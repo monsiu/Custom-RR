@@ -335,7 +335,8 @@ export function decide({ number, title = '', body = '', labels = [], createdAt =
   const name = model && makerWord && !norm(model).startsWith(norm(makerWord)) ? `${makerWord} ${model}` : model;
   const rawCodename = known?.codename ?? (declared || (kind === 'codename' ? key : ''));
   const codename = /^[a-z0-9][a-z0-9_.-]{2,}$/i.test(rawCodename) ? rawCodename : '';
-  if (!isDeviceRequest(title, labels) && !name && !codename) {
+  const asked = kind === 'name' ? title.replace(/^[^:]*:\s*/, '').trim().slice(0, 80) : '';
+  if (!isDeviceRequest(title, labels) && !name && !codename && !asked) {
     return result('needs-info', {
       labels: ['needs-info'],
       close: true,
@@ -350,7 +351,9 @@ export function decide({ number, title = '', body = '', labels = [], createdAt =
     ? `Your phone is the **${name}**${codename ? ` (\`${codename}\`)` : ''}.`
     : codename
       ? `Your phone reports the codename \`${codename}\`.`
-      : '';
+      : asked && !isDeviceRequest(title, labels)
+        ? `You asked about **${asked.replace(/[*`]/g, '')}**.`
+        : '';
   return result('uncovered', {
     labels: ['uncovered'],
     close: true,
