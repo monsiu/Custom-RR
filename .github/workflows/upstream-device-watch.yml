@@ -34,6 +34,10 @@ jobs:
           set -euo pipefail
           gh issue list -R "$GITHUB_REPOSITORY" --state open -L 500 \
             --json number,title,body,labels > /tmp/open.json
+          # Not-covered requests are closed on arrival; they still deserve the news.
+          gh issue list -R "$GITHUB_REPOSITORY" --state closed --label uncovered -L 1000 \
+            --json number,title,body,labels > /tmp/uncovered.json
+          node -e 'const f=require("fs");const a=JSON.parse(f.readFileSync("/tmp/open.json"));const b=JSON.parse(f.readFileSync("/tmp/uncovered.json"));f.writeFileSync("/tmp/open.json",JSON.stringify([...a,...b]))'
           node tool/match_open_requests.mjs /tmp/open.json > /tmp/hits.json
           cat /tmp/hits.json
           echo "count=$(node -pe 'JSON.parse(require("fs").readFileSync("/tmp/hits.json","utf8")).length')" >> "$GITHUB_OUTPUT"
@@ -95,6 +99,14 @@ jobs:
                 body: lines.join('\n'),
               });
               try {
+                if ((hit.labels ?? []).includes('uncovered')) {
+                  await github.rest.issues.removeLabel({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: hit.number,
+                    name: 'uncovered',
+                  });
+                }
                 await github.rest.issues.addLabels({
                   owner: context.repo.owner,
                   repo: context.repo.repo,

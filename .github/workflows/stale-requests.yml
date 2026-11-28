@@ -7,8 +7,8 @@ name: Stale requests
 # removes the `stale` label and resets the clock. This runs on every open
 # issue, device requests included: an old device request nobody has touched in
 # over three months is a stale demand signal, not a live one, and folding it
-# keeps the queue honest. Dedup and catalog triage still screen new requests on
-# open (request-dedup.yml, catalog-match-triage.yml).
+# keeps the queue honest. New requests are screened on open by
+# request-triage.yml.
 
 on:
   schedule:
@@ -33,6 +33,7 @@ jobs:
           days-before-stale: 90
           days-before-close: 14
           stale-issue-label: stale
+          exempt-issue-labels: most-wanted
           close-issue-reason: not_planned
           stale-issue-message: >-
             This request has had no activity for 90 days, so we have marked it

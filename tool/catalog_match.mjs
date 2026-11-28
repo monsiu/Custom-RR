@@ -9,6 +9,7 @@
 //          Weak matches are suggestions; they should never auto-close.
 
 import { readFileSync } from 'node:fs';
+import { codenameAliases as aliases } from './triage_rules.mjs';
 
 // argv for local runs; env for CI (avoids shell-injection via issue text).
 const title = process.argv[2] ?? process.env.ISSUE_TITLE ?? '';
@@ -41,22 +42,6 @@ const nonCodenames = new Set(
   ].map((w) => norm(w)),
 );
 const isCodenameLike = (t) => Boolean(t) && !nonCodenames.has(norm(t));
-
-// Reuse the app's alias map rather than duplicating it here, so a phone that
-// reports `olive` is still recognised as the Redmi 8 that ships as `mi439`.
-const aliases = (() => {
-  const map = new Map();
-  try {
-    const src = readFileSync('lib/util/codename_aliases.dart', 'utf8');
-    const block = src.match(/kCodenameAliases\s*=\s*<String,\s*String>\{([\s\S]*?)\n\};/);
-    for (const [, k, v] of (block?.[1] ?? '').matchAll(/'([^']+)'\s*:\s*'([^']+)'/g)) {
-      map.set(norm(k), norm(v));
-    }
-  } catch {
-    /* aliases are a bonus; matching still works without them */
-  }
-  return map;
-})();
 
 const index = [];
 for (const kind of ['roms', 'recoveries', 'roots']) {

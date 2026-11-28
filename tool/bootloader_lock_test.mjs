@@ -1,5 +1,5 @@
 // Keeps tool/bootloader_lock.mjs in sync with lib/util/bootloader_lock.dart,
-// since the CI triage (us-carrier-triage.yml) closes issues based on it.
+// since the CI triage (request-triage.yml) closes issues based on it.
 //
 // Usage: node tool/bootloader_lock_test.mjs
 

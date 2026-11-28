@@ -1,5 +1,5 @@
 // Asserts how tool/request_key.mjs keys requests, since the dedup workflow
-// (request-dedup.yml) closes issues based on it: a wrong key either folds two
+// (request-triage.yml) closes issues based on it: a wrong key either folds two
 // different phones together or bounces a real request as empty.
 //
 // Usage: node tool/request_key_test.mjs

@@ -16,7 +16,7 @@
 // Normalization and the alias map mirror tool/catalog_match.mjs so the two
 // agree on what a codename is.
 
-import { readFileSync } from 'node:fs';
+import { codenameAliases as aliases } from './triage_rules.mjs';
 
 const norm = (s) => (s ?? '').toLowerCase().replace(/[\s\-_]+/g, '');
 
@@ -28,20 +28,6 @@ const nonCodenames = new Set(
   ].map((w) => norm(w)),
 );
 const isCodenameLike = (t) => Boolean(t) && !nonCodenames.has(norm(t));
-
-const aliases = (() => {
-  const map = new Map();
-  try {
-    const src = readFileSync('lib/util/codename_aliases.dart', 'utf8');
-    const block = src.match(/kCodenameAliases\s*=\s*<String,\s*String>\{([\s\S]*?)\n\};/);
-    for (const [, k, v] of (block?.[1] ?? '').matchAll(/'([^']+)'\s*:\s*'([^']+)'/g)) {
-      map.set(norm(k), norm(v));
-    }
-  } catch {
-    /* aliases are a bonus; grouping still works without them */
-  }
-  return map;
-})();
 
 const resolve = (c) => aliases.get(c) ?? c;
 

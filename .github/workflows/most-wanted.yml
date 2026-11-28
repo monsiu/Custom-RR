@@ -1,0 +1,51 @@
+name: Most-wanted devices
+
+# Weekly digest of uncovered device requests, ranked by demand, kept in one
+# pinned issue (label `most-wanted`). This is the demand signal that replaces a
+# long queue of open per-device requests.
+
+on:
+  schedule:
+    # Tuesdays 08:00 UTC, after the upstream device watch.
+    - cron: '0 8 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: most-wanted
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Build and publish the digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh issue list -R "$GITHUB_REPOSITORY" --state all -L 3000 \
+            --json number,title,body,labels,reactionGroups,createdAt > /tmp/all.json
+          node tool/most_wanted.mjs /tmp/all.json > /tmp/body.md
+          gh label create most-wanted -R "$GITHUB_REPOSITORY" --color FBCA04 \
+            --description 'Pinned digest of the most-requested uncovered devices' 2>/dev/null || true
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label most-wanted -L 1 --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            url=$(gh issue create -R "$GITHUB_REPOSITORY" --title 'Most-wanted devices' \
+              --label most-wanted --body-file /tmp/body.md)
+            n=${url##*/}
+            gh issue pin "$n" -R "$GITHUB_REPOSITORY" || true
+            gh issue lock "$n" -R "$GITHUB_REPOSITORY" --reason resolved || true
+          else
+            gh issue edit "$n" -R "$GITHUB_REPOSITORY" --body-file /tmp/body.md
+          fi
+          echo "Digest is #$n" >> "$GITHUB_STEP_SUMMARY"

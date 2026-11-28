@@ -14,8 +14,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const workflow = readFileSync('.github/workflows/upstream-device-watch.yml', 'utf8');
 
-// Pull the `script: |` block out without a YAML dependency (same approach as
-// triage_reply_test.mjs): keep following lines that are blank or indented
+// Pull the `script: |` block out without a YAML dependency: keep following lines that are blank or indented
 // deeper than the key, then dedent.
 function extractScript(yaml) {
   const lines = yaml.split('\n');
@@ -41,7 +40,7 @@ const run = new AsyncFunction('github', 'context', 'core', 'require', extractScr
 // `priorComments` stands in for whatever is already on the issue.
 async function watch({ hit, priorComments = [] }) {
   writeFileSync('/tmp/hits.json', JSON.stringify([hit]));
-  const calls = { comments: [], labels: [], closed: false };
+  const calls = { comments: [], labels: [], removed: [], closed: false };
   const github = {
     paginate: async () => priorComments,
     rest: {
@@ -49,6 +48,7 @@ async function watch({ hit, priorComments = [] }) {
         listComments: () => {},
         createComment: async ({ body }) => calls.comments.push(body),
         addLabels: async ({ labels }) => calls.labels.push(...labels),
+        removeLabel: async ({ name }) => calls.removed.push(name),
         update: async ({ state }) => {
           if (state === 'closed') calls.closed = true;
         },
@@ -77,6 +77,16 @@ const cases = [
       if (!r.closed) return 'did not close a genuinely covered request';
       if (!r.labels.includes('already-covered')) return 'did not label already-covered';
       if (!r.comments[0]?.includes('do not flash any of these')) return 'dropped the model-number caveat';
+      return null;
+    },
+  },
+  {
+    name: 'a closed uncovered request swaps its label when coverage lands',
+    run: () => watch({ hit: { ...sampleHit, labels: ['device', 'uncovered'] } }),
+    check: (r) => {
+      if (!r.removed.includes('uncovered')) return 'left the uncovered label on';
+      if (!r.labels.includes('already-covered')) return 'did not label already-covered';
+      if (!r.comments.length) return 'did not tell the reporter';
       return null;
     },
   },

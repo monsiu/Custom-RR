@@ -1,0 +1,80 @@
+name: Request triage
+
+# One workflow answers every new device/ROM/recovery request with a single
+# decision from tool/triage_request.mjs (US-locked, needs info, already
+# covered, duplicate, possible match, or not covered). It replaces the three
+# separate on-open bots that used to race each other on the same issue.
+#
+# Manual dispatch with `sweep` re-triages every open request the same way
+# (oldest first). Use `dry_run` to preview the decisions in the job log.
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      sweep:
+        description: 'Re-triage every open request'
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Only log what would happen'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: request-triage-${{ github.event.issue.number || 'sweep' }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    if: github.event_name == 'workflow_dispatch' || github.event.issue.pull_request == null
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          SWEEP: ${{ inputs.sweep }}
+        run: |
+          set -euo pipefail
+          gh issue list -R "$GITHUB_REPOSITORY" --state open -L 1000 \
+            --json number,title,body,labels,createdAt > /tmp/open.json
+          most_wanted=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label most-wanted \
+            -L 1 --json number --jq '.[0].number // empty')
+          if [ "$SWEEP" = "true" ]; then
+            node tool/triage_sweep.mjs /tmp/open.json "$most_wanted" > /tmp/decisions.json
+          else
+            MOST_WANTED="$most_wanted" node tool/triage_request.mjs /tmp/open.json \
+              | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{const d=JSON.parse(s);d.number=Number(process.env.ISSUE_NUMBER);console.log(JSON.stringify([d]))})' \
+              > /tmp/decisions.json
+          fi
+          node -e 'for (const d of require("/tmp/decisions.json")) console.log(`#${d.number}: ${d.action} [${d.labels.join(", ")}]${d.close ? " close" : ""}`)'
+
+      - name: Apply
+        uses: actions/github-script@v9
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          SWEEP: ${{ inputs.sweep }}
+        with:
+          script: |
+            const decisions = JSON.parse(require('fs').readFileSync('/tmp/decisions.json', 'utf8'));
+            const { applyAll } = await import(`${process.env.GITHUB_WORKSPACE}/tool/triage_apply.mjs`);
+            const applied = await applyAll({
+              github, context, core, decisions,
+              dryRun: process.env.DRY_RUN === 'true',
+              delayMs: process.env.SWEEP === 'true' ? 3000 : 0,
+            });
+            core.info(`Applied ${applied} decision(s).`);

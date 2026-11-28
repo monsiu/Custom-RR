@@ -1,0 +1,35 @@
+{
+  "_comment": "Shared device rules for the issue triage bots. lib/util/codename_aliases.dart and lib/util/bootloader_lock.dart are the source of truth; test/triage_rules_sync_test.dart fails if this file drifts from them.",
+  "codenameAliases": {
+    "olive": "mi439",
+    "olivelite": "mi439",
+    "olivewood": "mi439",
+    "pine": "mi439",
+    "oneplus5": "cheeseburger",
+    "oneplus5t": "dumpling",
+    "oneplus6": "enchilada",
+    "oneplus6t": "fajita",
+    "oneplus7": "guacamoleb",
+    "oneplus7pro": "guacamole",
+    "oneplus7t": "hotdogb",
+    "oneplus7tpro": "hotdog"
+  },
+  "lockedModels": [
+    { "region": "US", "pattern": "^SM-[A-Z]?\\d+U1?$" },
+    { "region": "Canada", "pattern": "^SM-[A-Z]?\\d+W$" },
+    { "region": "US prepaid", "pattern": "^SM-S\\d+DL$" }
+  ],
+  "lockCases": {
+    "SM-A015U": "US",
+    "SM-G990U1": "US",
+    "SM-S908U": "US",
+    "SM-G988W": "Canada",
+    "SM-S111DL": "US prepaid",
+    "SAMSUNG-SM-G930U": "US",
+    "SM-A015F": null,
+    "SM-S908B": null,
+    "SM-G973F": null,
+    "CPH2653": null,
+    "RMX3939": null
+  }
+}
