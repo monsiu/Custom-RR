@@ -91,7 +91,8 @@ final List<_Watch> _watchlist = <_Watch>[
   _Watch(
     id: 'arrowos',
     displayName: 'ArrowOS',
-    thresholdUtc: _utc(2024, 7, 22),
+    // 2026-11-18 was a stray ".test" file on arrowos.github.io, not a revival (#610).
+    thresholdUtc: _utc(2026, 11, 19),
     githubOrgs: <String>['ArrowOS', 'ArrowOS-Devices'],
     officialUrl: 'https://arrowos.net/',
   ),
