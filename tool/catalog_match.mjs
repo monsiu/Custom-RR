@@ -112,7 +112,7 @@ const clean = (t) =>
   t && t.trim().length >= 3 && !/^20\d\d$/.test(t.trim()) && !/^\d+$/.test(t.trim())
     ? t.trim()
     : '';
-const titleParen = clean((title.match(/\(([^)]+)\)/) ?? [])[1]);
+const titleParen = clean([...title.matchAll(/\(([^)]+)\)/g)].map((m) => m[1]).filter((p) => /[a-z]/i.test(p)).pop());
 if (isCodenameLike(titleParen)) declared.push(titleParen);
 const fieldCodename = clean(field('Codename'));
 if (isCodenameLike(fieldCodename) && trustworthy(fieldCodename)) declared.push(fieldCodename);

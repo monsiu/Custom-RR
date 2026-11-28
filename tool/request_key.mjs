@@ -72,7 +72,9 @@ function nameKey(text) {
 // Returns { key, kind }; see the file header for what each kind means.
 export function requestKey(title = '', body = '') {
   // A declared codename wins: title parens first, then the Codename field.
-  const titleParen = clean((title.match(/\(([^)]+)\)/) ?? [])[1]);
+  // The app puts the codename in the final parentheses; model names such as
+  // "moto g(20)" can carry their own, so read from the end.
+  const titleParen = clean([...title.matchAll(/\(([^)]+)\)/g)].map((m) => m[1]).filter((p) => /[a-z]/i.test(p)).pop());
   if (isCodenameLike(titleParen) && norm(titleParen).length >= 3) {
     return { key: resolve(norm(titleParen)), kind: 'codename' };
   }
