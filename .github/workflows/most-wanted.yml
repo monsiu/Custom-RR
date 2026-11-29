@@ -9,6 +9,9 @@ on:
   schedule:
     # Tuesdays 08:00 UTC, after the upstream device watch.
     - cron: '0 8 * * 2'
+  push:
+    paths:
+      - assets/catalog.json
   workflow_dispatch:
 
 permissions:
