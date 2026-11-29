@@ -1,0 +1,2 @@
+- De GSI-pagina controleert nu uw telefoon en vertelt u welke afbeelding u moet downloaden. Telefoons die niet kunnen worden ontgrendeld, zoals veel Huawei-, Honor-, vivo- en Amerikaanse Samsung-modellen, krijgen nu een duidelijke waarschuwing.
+- Verzoeken laten nu zien wat u als eerste kunt proberen en waar uw telefoon op de meest gezochte lijst staat, en kunnen u vertellen wanneer uw telefoon is toegevoegd.

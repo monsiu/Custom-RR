@@ -1,0 +1,2 @@
+- GSI leht kontrollib nüüd teie telefoni ja ütleb teile, millist pilti alla laadida. Telefonid, mida ei saa avada, nagu paljud Huawei, Honor, vivo ja USA Samsung mudelid, saavad nüüd selge hoiatuse.
+- Päringud näitavad nüüd, mida saate esimesena proovida ja kus teie telefon on enimsoovitavate loendis, ning võivad teile teada anda, kui teie telefon on lisatud.

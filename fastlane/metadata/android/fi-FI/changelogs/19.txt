@@ -1,0 +1,2 @@
+- GSI-sivu tarkistaa nyt puhelimesi ja kertoo, minkä kuvan haluat ladata. Puhelimet, joita ei voi avata, kuten monet Huawei-, Honor-, vivo- ja US Samsung-mallit, saavat nyt selkeän varoituksen.
+- Pyynnöt näyttävät nyt, mitä voit kokeilla ensin ja missä puhelimesi sijoittuu halutuimpien listalle, ja voivat kertoa sinulle, kun puhelimesi lisätään.

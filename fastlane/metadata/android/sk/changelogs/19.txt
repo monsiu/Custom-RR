@@ -1,0 +1,2 @@
+- Stránka GSI teraz skontroluje váš telefón a povie vám, ktorý obrázok si chcete stiahnuť. Telefóny, ktoré sa nedajú odomknúť, ako mnoho modelov Huawei, Honor, vivo a US Samsung, teraz dostanú jasné varovanie.
+- Žiadosti teraz ukazujú, čo môžete vyskúšať ako prvé a kde je váš telefón na zozname najžiadanejších, a môžu vám povedať, kedy bude váš telefón pridaný.

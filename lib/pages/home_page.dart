@@ -11,6 +11,7 @@ import '../widgets/brand_image.dart';
 import '../widgets/device_suggestion.dart';
 import '../widgets/donation_nudge.dart';
 import '../widgets/rating_nudge.dart';
+import '../widgets/watched_device_banner.dart';
 import '../widgets/whats_new.dart';
 
 class HomePage extends StatefulWidget {
@@ -243,6 +244,7 @@ class _HomePageState extends State<HomePage> {
                     if (q.isNotEmpty)
                       _SearchResults(hits: hits, query: q)
                     else ...<Widget>[
+                      const WatchedDeviceBanner(),
                       const DeviceSuggestion(compact: true),
                       const DonationNudge(),
                       const RatingNudge(),

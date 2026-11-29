@@ -1,0 +1,2 @@
+- La pàgina GSI ara comprova el vostre telèfon i us indica quina imatge voleu descarregar. Els telèfons que no es poden desbloquejar, com molts models Huawei, Honor, vivo i US Samsung, reben ara un avís clar.
+- Les sol·licituds ara mostren què pots provar primer i on es troba el teu telèfon a la llista més desitjada, i et poden dir quan s'afegeix el teu telèfon.

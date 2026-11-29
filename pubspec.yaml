@@ -1,7 +1,7 @@
 name: custom_rr
 description: A single home for popular Android custom ROMs and recoveries, with links, screenshots, and flashing instructions.
 publish_to: 'none'
-version: 1.5.0+18
+version: 1.6.0+19
 
 # SPDX-License-Identifier: GPL-3.0-only
 homepage: https://github.com/monsiu/Custom-RR
@@ -38,6 +38,8 @@ dependencies:
   path_provider: ^2.1.6
 
 dev_dependencies:
+  integration_test:
+    sdk: flutter
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
@@ -74,6 +76,7 @@ flutter:
     # maintained build exists, so a search never dead-ends. Refresh with
     # tool/fetch_play_devices.py --refresh.
     - assets/device_index.json
+    - assets/most_wanted.json
     - PRIVACY.md
     # Catalog logo artwork (device/brand imageAsset + ROM/recovery headerAsset)
     # is NOT bundled. It is hosted in this repo's images/ folder and loaded over

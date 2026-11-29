@@ -43,6 +43,40 @@ Future<void> openProjectRequest({required String kind}) async {
   await _openIssueForm(uri);
 }
 
+/// Builds the device request title. Some GitHub clients drop the issue form
+/// body, so the title alone must identify the phone for the triage bot:
+/// `Device request: <brand> <model> [<model number>] (<codename>)`, with the
+/// codename always in the final parentheses.
+@visibleForTesting
+String deviceRequestTitle({
+  String? query,
+  String? brand,
+  String? model,
+  String? codename,
+  String? modelNumber,
+}) {
+  String clean(String? s) => (s ?? '')
+      .replaceAll(RegExp(r'[()\[\]]'), ' ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+  final String cn = clean(codename);
+  final String b = clean(brand);
+  final String m = clean(model);
+  final String number = clean(modelNumber);
+  if (cn.isEmpty && b.isEmpty && m.isEmpty) {
+    final String q = (query ?? '').trim();
+    return q.isEmpty ? 'Device request: ' : 'Device request: $q';
+  }
+  final List<String> parts = <String>[
+    if (b.isNotEmpty && !m.toLowerCase().startsWith(b.toLowerCase())) b,
+    if (m.isNotEmpty) m,
+    if (number.isNotEmpty && !m.toLowerCase().contains(number.toLowerCase()))
+      '[$number]',
+    if (cn.isNotEmpty) '($cn)',
+  ];
+  return 'Device request: ${parts.join(' ')}';
+}
+
 /// Opens GitHub's issue form so users can ask for a missing device to be added.
 /// Opens the `device_request.yml` form (label `device`).
 ///
@@ -54,11 +88,18 @@ Future<void> openDeviceRequest({
   String? brand,
   String? model,
   String? codename,
+  String? modelNumber,
 }) async {
   final String trimmed = (query ?? '').trim();
   final Map<String, String> params = <String, String>{
     'template': 'device_request.yml',
-    'title': trimmed.isEmpty ? 'Device request: ' : 'Device request: $trimmed',
+    'title': deviceRequestTitle(
+      query: trimmed,
+      brand: brand,
+      model: model,
+      codename: codename,
+      modelNumber: modelNumber,
+    ),
     'labels': 'device',
   };
   // The device issue form uses these IDs, so device cards can fill the exact
@@ -87,14 +128,17 @@ Future<void> openCatalogReport({
   required String projectId,
   required String currentUrl,
 }) async {
-  final Uri uri =
-      Uri.https('github.com', '/monsiu/Custom-RR/issues/new', <String, String>{
-        'template': 'catalog_correction.yml',
-        'title': 'Catalog report: $projectName',
-        'labels': 'data',
-        'entry': '$projectName (catalog ID: $projectId)',
-        'source': currentUrl,
-      });
+  final Uri uri = Uri.https(
+    'github.com',
+    '/monsiu/Custom-RR/issues/new',
+    <String, String>{
+      'template': 'catalog_correction.yml',
+      'title': 'Catalog report: $projectName',
+      'labels': 'data',
+      'entry': '$projectName (catalog ID: $projectId)',
+      'source': currentUrl,
+    },
+  );
   await _openIssueForm(uri);
 }
 

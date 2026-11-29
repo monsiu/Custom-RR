@@ -1,5 +1,5 @@
 {
-  "_comment": "Shared device rules for the issue triage bots. lib/util/codename_aliases.dart and lib/util/bootloader_lock.dart are the source of truth; test/triage_rules_sync_test.dart fails if this file drifts from them.",
+  "_comment": "Shared device rules for the issue triage bots. lib/util/codename_aliases.dart, lib/util/bootloader_lock.dart and lib/util/brand_unlock.dart are the source of truth; test/triage_rules_sync_test.dart fails if this file drifts from them.",
   "codenameAliases": {
     "olive": "mi439",
     "olivelite": "mi439",
@@ -12,7 +12,24 @@
     "oneplus7": "guacamoleb",
     "oneplus7pro": "guacamole",
     "oneplus7t": "hotdogb",
-    "oneplus7tpro": "hotdog"
+    "oneplus7tpro": "hotdog",
+    "oneplus8": "instantnoodle",
+    "oneplus8pro": "instantnoodlep",
+    "oneplus8t": "kebab",
+    "oneplus9": "lemonade",
+    "oneplus9pro": "lemonadep",
+    "oneplus9r": "lemonades",
+    "oneplusnord": "avicii",
+    "marblein": "marble"
+  },
+  "brandUnlock": {
+    "huawei": "blocked",
+    "honor": "blocked",
+    "vivo": "blocked",
+    "iqoo": "blocked",
+    "oppo": "restricted",
+    "realme": "restricted",
+    "nokia": "restricted"
   },
   "lockedModels": [
     { "region": "US", "pattern": "^SM-[A-Z]?\\d+U1?$" },

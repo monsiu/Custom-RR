@@ -1,0 +1,2 @@
+- Die GSI-Seite überprüft nun Ihr Telefon und teilt Ihnen mit, welches Bild Sie herunterladen müssen. Telefone, die nicht entsperrt werden können, wie viele Huawei-, Honor-, vivo- und US-Samsung-Modelle, erhalten jetzt eine deutliche Warnung.
+- Anfragen zeigen jetzt, was Sie zuerst ausprobieren können und wo Ihr Telefon auf der Liste der meistgesuchten Geräte steht, und können Ihnen mitteilen, wann Ihr Telefon hinzugefügt wird.

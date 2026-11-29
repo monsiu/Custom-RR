@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:custom_rr/util/bootloader_lock.dart';
+import 'package:custom_rr/util/brand_unlock.dart';
 import 'package:custom_rr/util/codename_aliases.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -16,6 +17,16 @@ void main() {
     expect(
       Map<String, String>.from(rules['codenameAliases'] as Map),
       kCodenameAliases,
+    );
+  });
+
+  test('brand unlock rules match kBrandUnlock', () {
+    expect(
+      Map<String, String>.from(rules['brandUnlock'] as Map),
+      <String, String>{
+        for (final MapEntry<String, BrandUnlock> e in kBrandUnlock.entries)
+          e.key: e.value.policy.name,
+      },
     );
   });
 

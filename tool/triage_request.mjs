@@ -19,7 +19,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { detectLockedModel } from './bootloader_lock.mjs';
 import { requestKey } from './request_key.mjs';
-import { codenameAliases } from './triage_rules.mjs';
+import { brandUnlock, codenameAliases } from './triage_rules.mjs';
 
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.monsiu.custom_rr';
 const RATING = `If Custom RR helped you out, a quick rating on Google Play goes a long way and helps other people find the app: ${PLAY_URL}`;
@@ -30,8 +30,17 @@ const REQUEST = /device request|rom request|recovery request|rom or recovery|roo
 
 export const TRIAGE_LABELS = [
   'already-covered', 'uncovered', 'needs-info', 'possible-match', 'duplicate',
-  'us-locked', 'gsi-candidate',
+  'us-locked', 'gsi-candidate', 'brand-locked',
 ];
+
+const UNLOCK_REASON = {
+  huawei: 'Huawei stopped issuing bootloader unlock codes in 2018, so its phones from then on cannot normally be unlocked.',
+  honor: 'Honor stopped issuing bootloader unlock codes in 2018, so its phones from then on cannot normally be unlocked.',
+  vivo: 'vivo (and iQOO) does not offer an official way to unlock the bootloader on its current phones.',
+  oppo: 'OPPO only unlocks through its Deep Testing app, and most recent models are refused.',
+  realme: 'realme only unlocks through its Deep Testing app, and most recent models are refused.',
+  nokia: 'HMD does not offer an official bootloader unlock for most Nokia phones.',
+};
 
 const norm = (s) => (s ?? '').toLowerCase().replace(/[\s\-_]+/g, '');
 
@@ -293,6 +302,21 @@ export function decide({ number, title = '', body = '', labels = [], createdAt =
     });
   }
 
+  // Makers that do not allow unlocking: no request can be fulfilled.
+  if (deviceForm && brandUnlock.get(brand) === 'blocked') {
+    return result('brand-locked', {
+      labels: ['brand-locked'],
+      close: true,
+      comment: lines(
+        'Hey, thanks for the request! 🙏 Honest heads-up first:',
+        '',
+        `${UNLOCK_REASON[brand] ?? 'This maker does not offer a way to unlock the bootloader.'} Without an unlocked bootloader no custom ROM, recovery or GSI can be installed, so there is nothing we could add that would run on this phone.`,
+        '',
+        'Closing this one out. If your exact model does have a working **OEM unlocking** toggle in Developer options, reply here with the model number and we will take another look. 👍',
+      ),
+    });
+  }
+
   // 5. Same device already has an open request.
   const canonical = findCanonical({ number, key, kind, createdAt, openIssues });
   if (canonical) {
@@ -367,6 +391,9 @@ export function decide({ number, title = '', body = '', labels = [], createdAt =
       '',
       'Please do not flash a build made for a different codename or model, since that can brick the device.',
       '',
+      ...(brandUnlock.get(brand) === 'restricted'
+        ? [`Heads-up: ${UNLOCK_REASON[brand]} Check that yours unlocks before counting on any of the above.`, '']
+        : []),
       ...mostWantedLine(mostWanted),
       'Closing this so the tracker stays focused. Your request still counts: if an upstream project starts building for this device, it appears in the app automatically and this issue gets a comment. 👍',
       '',

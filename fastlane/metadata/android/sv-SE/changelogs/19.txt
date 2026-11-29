@@ -1,0 +1,2 @@
+- GSI-sidan kontrollerar nu din telefon och talar om för dig vilken bild du ska ladda ner. Telefoner som inte går att låsa upp, som många Huawei, Honor, vivo och US Samsung modeller, får nu en tydlig varning.
+- Förfrågningar visar nu vad du kan prova först och var din telefon rankas på listan över mest eftersökta, och kan berätta när din telefon läggs till.

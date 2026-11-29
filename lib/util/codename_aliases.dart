@@ -37,6 +37,15 @@ const Map<String, String> kCodenameAliases = <String, String>{
   'oneplus7pro': 'guacamole',
   'oneplus7t': 'hotdogb',
   'oneplus7tpro': 'hotdog',
+  'oneplus8': 'instantnoodle',
+  'oneplus8pro': 'instantnoodlep',
+  'oneplus8t': 'kebab',
+  'oneplus9': 'lemonade',
+  'oneplus9pro': 'lemonadep',
+  'oneplus9r': 'lemonades',
+  'oneplusnord': 'avicii',
+  // Xiaomi India variants ship the same hardware as the global codename.
+  'marblein': 'marble', // POCO F5 (23049PCD8I)
 };
 
 final RegExp _vendorPrefix = RegExp(r'^(infinix|tecno|itel)[-_](.+)$');

@@ -1,0 +1,2 @@
+- Halaman GSI sekarang memeriksa telepon Anda dan memberi tahu Anda gambar mana yang akan diunduh. Ponsel yang tidak dapat dibuka kuncinya, seperti kebanyakan model Huawei, Honor, vivo, dan Samsung AS, kini mendapat peringatan yang jelas.
+- Permintaan sekarang menunjukkan apa yang dapat Anda coba terlebih dahulu dan di mana peringkat ponsel Anda dalam daftar paling dicari, dan dapat memberi tahu Anda kapan ponsel Anda ditambahkan.

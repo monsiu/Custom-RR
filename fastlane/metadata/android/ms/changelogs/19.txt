@@ -1,0 +1,2 @@
+- Halaman GSI kini menyemak telefon anda dan memberitahu anda imej yang hendak dimuat turun. Telefon yang tidak boleh dibuka kuncinya, seperti kebanyakan model Huawei, Honor, vivo dan Samsung AS, kini mendapat amaran yang jelas.
+- Permintaan kini menunjukkan perkara yang anda boleh cuba dahulu dan kedudukan telefon anda dalam senarai paling dikehendaki, dan boleh memberitahu anda apabila telefon anda ditambahkan.

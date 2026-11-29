@@ -2,15 +2,29 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../data/catalog_repository.dart';
+import '../data/most_wanted_repository.dart';
 import '../models.dart';
 import '../routes.dart';
 import '../theme.dart';
 import '../util/bootloader_lock.dart';
+import '../util/brand_unlock.dart';
 import '../util/device_detector.dart';
-import '../util/request_project.dart';
 import '../util/xda_search.dart';
 import '../widgets/bootloader_lock_banner.dart';
 import '../widgets/catalog_card.dart' show xdaSearchUri;
+import 'brand_unlock_banner.dart';
+import 'device_request_sheet.dart';
+
+void _askForDevice(BuildContext context, DetectedDevice device) {
+  showDeviceRequestSheet(
+    context,
+    name: '${device.manufacturer} ${device.model}'.trim(),
+    brand: device.manufacturer,
+    model: device.model,
+    codename: device.codename,
+    lock: bootloaderLockForModel(device.model),
+  );
+}
 
 /// On-device suggestion shown at the top of the Home and Find My Phone pages.
 ///
@@ -20,11 +34,15 @@ import '../widgets/catalog_card.dart' show xdaSearchUri;
 /// Renders nothing on iOS, desktop, web, or while detection is in flight, so
 /// callers can drop it in unconditionally.
 class DeviceSuggestion extends StatefulWidget {
-  const DeviceSuggestion({super.key, this.compact = false});
+  const DeviceSuggestion({super.key, this.compact = false, this.debugDevice});
 
   /// Shows the unmatched-device suggestion as a short expandable row.
   /// Home uses this to keep the catalog and primary actions in view.
   final bool compact;
+
+  /// Skips on-device detection; tests only.
+  @visibleForTesting
+  final DetectedDevice? debugDevice;
 
   @override
   State<DeviceSuggestion> createState() => _DeviceSuggestionState();
@@ -44,8 +62,13 @@ class _DeviceSuggestionState extends State<DeviceSuggestion> {
   }
 
   Future<void> _detect() async {
-    if (!DeviceDetector.isSupported) return;
-    final DetectedDevice device = await DeviceDetector.instance.detect();
+    final DetectedDevice device;
+    if (widget.debugDevice != null) {
+      device = widget.debugDevice!;
+    } else {
+      if (!DeviceDetector.isSupported) return;
+      device = await DeviceDetector.instance.detect();
+    }
     if (!mounted || !device.hasCodename) return;
     final CatalogRepository repo = CatalogRepository.instance;
     final DeviceRef? ref = repo.deviceRefByCodenameOnly(device.codename);
@@ -96,17 +119,56 @@ class _DeviceSuggestionState extends State<DeviceSuggestion> {
             onDismiss: () => setState(() => _dismissed = true),
           );
     final BootloaderLock? lock = _lock;
+    final bool matched = _match != null && _brandEntry != null;
+    final BrandUnlock? brandUnlock = lock == null && !matched
+        ? brandUnlockFor(device.manufacturer)
+        : null;
+    final Widget? warning = lock != null
+        ? BootloaderLockBanner(lock: lock, compact: widget.compact)
+        : brandUnlock != null
+        ? BrandUnlockBanner(unlock: brandUnlock, compact: widget.compact)
+        : null;
     return Padding(
       padding: const EdgeInsets.only(bottom: 16),
-      child: lock == null
+      child: warning == null
           ? card
           : Column(
               children: <Widget>[
-                BootloaderLockBanner(lock: lock, compact: widget.compact),
+                warning,
                 const SizedBox(height: 10),
                 card,
               ],
             ),
+    );
+  }
+}
+
+class _NotListedSubtitle extends StatelessWidget {
+  const _NotListedSubtitle({required this.codename, this.compact = true});
+
+  final String codename;
+  final bool compact;
+
+  @override
+  Widget build(BuildContext context) {
+    final MostWantedRepository repo = MostWantedRepository.instance;
+    return ListenableBuilder(
+      listenable: repo,
+      builder: (BuildContext context, _) {
+        final MostWantedEntry? entry = repo.entryFor(codename);
+        if (!compact) {
+          return entry == null
+              ? const SizedBox.shrink()
+              : Text(mostWantedLine(entry, repo.total));
+        }
+        return Text(
+          entry == null
+              ? 'Not listed · tap for options'
+              : 'Not listed · #${entry.rank} most wanted',
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        );
+      },
     );
   }
 }
@@ -138,11 +200,7 @@ class _CompactUnmatchedCard extends StatelessWidget {
           overflow: TextOverflow.ellipsis,
           style: Theme.of(context).textTheme.titleSmall,
         ),
-        subtitle: const Text(
-          'Not listed · tap for options',
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-        ),
+        subtitle: _NotListedSubtitle(codename: device.codename),
         childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
         children: <Widget>[
           Align(
@@ -180,16 +238,9 @@ class _CompactUnmatchedCard extends StatelessWidget {
                 ),
               ),
               TextButton.icon(
-                icon: const Icon(Icons.add_to_home_screen, size: 18),
-                label: const Text('Request it'),
-                onPressed: () => openDeviceRequest(
-                  query:
-                      '${device.manufacturer} ${device.model} '
-                      '(${device.codename})',
-                  brand: device.manufacturer,
-                  model: device.model,
-                  codename: device.codename,
-                ),
+                icon: const Icon(Icons.how_to_vote_outlined, size: 18),
+                label: const Text('Add my vote'),
+                onPressed: () => _askForDevice(context, device),
               ),
               TextButton.icon(
                 icon: const Icon(Icons.close_rounded, size: 18),
@@ -339,8 +390,18 @@ class _UnmatchedCard extends StatelessWidget {
               padding: const EdgeInsets.only(left: 36, right: 8),
               child: Text(
                 'It may still boot a Treble GSI, and XDA often has builds or '
-                'guides for it. You can also ask us to add it.',
+                'guides for it. You can also add a vote for it.',
                 style: text.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.only(left: 36, right: 8, top: 4),
+              child: DefaultTextStyle.merge(
+                style: text.bodySmall?.copyWith(fontWeight: FontWeight.w600),
+                child: _NotListedSubtitle(
+                  codename: device.codename,
+                  compact: false,
+                ),
               ),
             ),
             const SizedBox(height: 8),
@@ -374,16 +435,9 @@ class _UnmatchedCard extends StatelessWidget {
                     ),
                   ),
                   TextButton.icon(
-                    icon: const Icon(Icons.add_to_home_screen, size: 18),
-                    label: const Text('Request it'),
-                    onPressed: () => openDeviceRequest(
-                      query:
-                          '${device.manufacturer} ${device.model} '
-                          '(${device.codename})',
-                      brand: device.manufacturer,
-                      model: device.model,
-                      codename: device.codename,
-                    ),
+                    icon: const Icon(Icons.how_to_vote_outlined, size: 18),
+                    label: const Text('Add my vote'),
+                    onPressed: () => _askForDevice(context, device),
                   ),
                 ],
               ),

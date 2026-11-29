@@ -1,0 +1,2 @@
+- GSI síðan skoðar símann þinn og segir þér hvaða mynd á að hlaða niður. Símar sem ekki er hægt að opna, eins og margar Huawei, Honor, vivo og US Samsung gerðir, fá nú skýra viðvörun.
+- Beiðnir sýna núna hvað þú getur prófað fyrst og hvar síminn þinn er á lista yfir eftirsóttustu og getur sagt þér hvenær símanum þínum er bætt við.

@@ -1,0 +1,2 @@
+- Stranica GSI sada provjerava vaš telefon i govori vam koju sliku da preuzmete. Telefoni koji se ne mogu otključati, poput mnogih modela Huawei, Honor, vivo i US Samsung, sada dobivaju jasno upozorenje.
+- Zahtjevi sada pokazuju što možete prvo isprobati i gdje se vaš telefon nalazi na popisu najtraženijih, te vam mogu reći kada je vaš telefon dodan.

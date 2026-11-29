@@ -1,0 +1,2 @@
+- A página GSI verifica agora o seu telefone e diz-lhe qual a imagem a descarregar. Os telefones que não podem ser desbloqueados, como muitos modelos Huawei, Honor, vivo e US Samsung, recebem agora um aviso claro.
+- Os pedidos mostram agora o que pode tentar primeiro e onde o seu telefone está classificado na lista dos mais procurados, além de lhe dizerem quando o seu telefone é adicionado.

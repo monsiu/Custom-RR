@@ -4,7 +4,9 @@ import 'package:url_launcher/url_launcher.dart';
 import '../routes.dart';
 import '../util/breakpoints.dart';
 import '../util/request_project.dart';
+import '../util/treble_check.dart';
 import '../widgets/app_shell.dart';
+import '../widgets/treble_check_card.dart';
 
 /// Project Treble / GSI overview and quick-start. Treble is largely a
 /// universal flow on any Android 9+ device that ships with a vendor
@@ -561,6 +563,8 @@ class TreblePage extends StatelessWidget {
                 subtitle: 'Two ways to find out in 30 seconds.',
               ),
               const SizedBox(height: 12),
+              const TrebleCheckCard(),
+              if (TrebleCheck.isSupported) const SizedBox(height: 12),
               Card(
                 clipBehavior: Clip.antiAlias,
                 child: Column(

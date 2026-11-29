@@ -1,0 +1,2 @@
+- Trang GSI hiện sẽ kiểm tra điện thoại của bạn và cho bạn biết hình ảnh nào cần tải xuống. Những điện thoại không thể mở khóa, như nhiều mẫu Huawei, Honor, vivo và US Samsung, giờ đây đã nhận được cảnh báo rõ ràng.
+- Các yêu cầu hiện hiển thị những gì bạn có thể thử trước tiên và vị trí điện thoại của bạn được xếp hạng trong danh sách mong muốn nhất, đồng thời có thể cho bạn biết khi nào điện thoại của bạn được thêm.

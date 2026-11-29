@@ -1,0 +1,2 @@
+- The GSI page now checks your phone and tells you which image to download. Phones that cannot be unlocked, like many Huawei, Honor, vivo and US Samsung models, now get a clear warning.
+- Requests now show what you can try first and where your phone ranks on the most-wanted list, and can tell you when your phone is added.

@@ -1,0 +1,2 @@
+- Strona GSI sprawdzi teraz Twój telefon i poinformuje Cię, który obraz pobrać. Telefony, których nie można odblokować, jak wiele modeli Huawei, Honor, vivo i US Samsung, otrzymują teraz wyraźne ostrzeżenie.
+- Żądania pokazują teraz, czego możesz spróbować w pierwszej kolejności i gdzie Twój telefon znajduje się na liście najbardziej poszukiwanych, a także informują Cię, kiedy Twój telefon zostanie dodany.

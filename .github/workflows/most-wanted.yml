@@ -2,7 +2,8 @@ name: Most-wanted devices
 
 # Weekly digest of uncovered device requests, ranked by demand, kept in one
 # pinned issue (label `most-wanted`). This is the demand signal that replaces a
-# long queue of open per-device requests.
+# long queue of open per-device requests. The same ranking is committed as
+# assets/most_wanted.json, which the app reads to show a phone's rank.
 
 on:
   schedule:
@@ -11,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 concurrency:
@@ -23,7 +24,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          # Deploy keys bypass the main-branch ruleset, same as sync-freshness.
+          ssh-key: ${{ secrets.FRESHNESS_DEPLOY_KEY }}
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
@@ -35,7 +38,7 @@ jobs:
           set -euo pipefail
           gh issue list -R "$GITHUB_REPOSITORY" --state all -L 3000 \
             --json number,title,body,labels,reactionGroups,createdAt > /tmp/all.json
-          node tool/most_wanted.mjs /tmp/all.json > /tmp/body.md
+          node tool/most_wanted.mjs /tmp/all.json --json assets/most_wanted.json > /tmp/body.md
           gh label create most-wanted -R "$GITHUB_REPOSITORY" --color FBCA04 \
             --description 'Pinned digest of the most-requested uncovered devices' 2>/dev/null || true
           n=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label most-wanted -L 1 --json number --jq '.[0].number // empty')
@@ -49,3 +52,18 @@ jobs:
             gh issue edit "$n" -R "$GITHUB_REPOSITORY" --body-file /tmp/body.md
           fi
           echo "Digest is #$n" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the ranking for the app (if changed)
+        run: |
+          # Ignore the timestamp so an unchanged ranking does not commit.
+          if git diff --quiet -I '_generatedAt' -- assets/most_wanted.json 2>/dev/null \
+             && git ls-files --error-unmatch assets/most_wanted.json >/dev/null 2>&1; then
+            echo 'Ranking unchanged.'
+            exit 0
+          fi
+          git config user.name  'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add assets/most_wanted.json
+          git commit -m 'chore(most-wanted): weekly ranking [skip ci]'
+          git pull --rebase -q origin main
+          git push

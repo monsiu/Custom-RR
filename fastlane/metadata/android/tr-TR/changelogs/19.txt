@@ -1,0 +1,2 @@
+- GSI sayfası artık telefonunuzu kontrol eder ve size hangi resmi indireceğinizi söyler. Birçok Huawei, Honor, vivo ve ABD Samsung modeli gibi kilidi açılamayan telefonlar artık net bir uyarı alıyor.
+- İstekler artık ilk önce neyi deneyebileceğinizi ve telefonunuzun en çok arananlar listesinde nerede olduğunu gösteriyor ve telefonunuzun ne zaman eklendiğini size bildirebiliyor.

@@ -73,6 +73,25 @@ const cases = [
     title: 'ROM request: SomeNewROM', labels: ['request'],
     body: '### Name\n\nSomeNewROM\n\n### Official website or source\n\nhttps://example.org\n',
   }), (d) => (d.action === 'skip' ? null : `got ${d.action}`)],
+  ['blocked brand is closed with the unlock explanation', () => triage({ title: 'Device request: vivo V2250 (v2250)' }), (d) => {
+    if (d.action !== 'brand-locked' || !d.close) return `got ${d.action}`;
+    if (!d.comment.includes('vivo')) return 'did not name the maker';
+    return null;
+  }],
+  ['Honor is brand-locked via the Brand field', () => triage({
+    title: 'Device request: ELA-LX2', labels: ['device'], body: '### Brand\n\nHONOR\n\n### Model\n\nELA-LX2',
+  }), (d) => (d.action === 'brand-locked' ? null : `got ${d.action}`)],
+  ['restricted brand stays a vote but carries a caution', () => triage({ title: 'Device request: realme RMX3630 (re8ddcl1)' }), (d) => {
+    if (d.action !== 'uncovered') return `got ${d.action}`;
+    if (!d.comment.includes('Deep Testing')) return 'missing the realme caution';
+    return null;
+  }],
+  ['covered device from a blocked brand is still answered as covered', () => triage({ title: 'Device request: Huawei P20 Lite (anne)' }),
+    (d) => (d.action === 'brand-locked' && catalogMatch('Device request: Huawei P20 Lite (anne)', '').strength === 'strong' ? 'closed a covered device as brand-locked' : null)],
+  ['OnePlus stock name resolves through the new alias', () => triage({ title: 'Device request: OnePlus OnePlus9Pro (OnePlus9Pro)' }),
+    (d) => (d.action === 'already-covered' ? null : `oneplus9pro should resolve to lemonadep, got ${d.action}`)],
+  ['POCO F5 India variant resolves to marble', () => triage({ title: 'Device request: Xiaomi 23049PCD8I (marblein)' }),
+    (d) => (d.action === 'already-covered' ? null : `marblein should resolve to marble, got ${d.action}`)],
   ['US carrier unit is closed as locked', () => triage({ title: 'Device request: samsung SM-S901U (r0q)', body: US }),
     (d) => (d.action === 'us-locked' && d.close ? null : `got ${d.action}`)],
   ['US unit with OEM unlocking gets GSI guidance', () => triage({ title: 'Device request: motorola moto g 2025 (kansas)', body: `${US}\n\n${OEM}` }),

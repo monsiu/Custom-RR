@@ -6,13 +6,14 @@ import '../data/device_index.dart';
 import '../data/freshness_repository.dart';
 import '../models.dart';
 import '../routes.dart';
+import '../util/bootloader_lock.dart';
 import '../util/breakpoints.dart';
 import '../util/codename_aliases.dart';
-import '../util/request_project.dart';
 import '../util/xda_search.dart';
 import '../widgets/app_shell.dart';
 import '../widgets/brand_image.dart';
 import '../widgets/catalog_card.dart' show xdaSearchUri;
+import '../widgets/device_request_sheet.dart';
 import '../widgets/device_suggestion.dart';
 import '../widgets/freshness_badge.dart';
 import '../widgets/select_device_button.dart';
@@ -259,10 +260,25 @@ class _FindPhonePageState extends State<FindPhonePage> {
                                 ),
                               ),
                               OutlinedButton.icon(
-                                icon: const Icon(Icons.add_to_home_screen),
-                                label: const Text('Request this device'),
-                                onPressed: () =>
-                                    openDeviceRequest(query: _query.trim()),
+                                icon: const Icon(Icons.how_to_vote_outlined),
+                                label: const Text('Add my vote'),
+                                onPressed: () => showDeviceRequestSheet(
+                                  context,
+                                  name: _recognised?.label.isNotEmpty == true
+                                      ? _recognised!.label
+                                      : _query.trim(),
+                                  brand: _recognised?.brand,
+                                  model: _recognised?.name ?? _query.trim(),
+                                  codename: _recognised?.codename,
+                                  modelNumber: _recognised?.models
+                                      .where(
+                                        (String m) =>
+                                            m.toLowerCase() ==
+                                            _query.trim().toLowerCase(),
+                                      )
+                                      .firstOrNull,
+                                  lock: bootloaderLockForModel(_query.trim()),
+                                ),
                               ),
                             ],
                           ),

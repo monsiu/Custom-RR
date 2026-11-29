@@ -6,7 +6,25 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-11-29
+
 ### Added
+
+- **"Will a GSI work on my phone?" check.** The Treble & GSI page reads
+  your phone's build properties on Android and tells you whether it supports
+  Treble, its architecture, A/B or A-only layout, whether to flash from
+  fastbootd, the minimum Android version to pick, and the image tag to look
+  for (for example `arm64_bvN`).
+- **Brand unlock warnings.** Phones the catalog does not cover now show
+  whether their maker allows bootloader unlocking at all. Huawei, Honor,
+  vivo and iQOO get a red "cannot normally be unlocked" note; OPPO, realme
+  and Nokia get an amber note that unlocking is restricted.
+- **Most-wanted ranking in the app.** If other people have asked for your
+  phone, its card shows where it sits on the public most-wanted list and how
+  many votes it has.
+- **Tell me when my phone is added.** Switch it on from the request sheet and
+  the home screen shows a card as soon as a catalog update covers your phone.
+  The check runs on your phone; nothing is sent anywhere.
 
 - **Carrier-locked bootloader warning.** On-device detection and per-model
   pages now flag Samsung US, Canada and US-prepaid models (model numbers
@@ -18,6 +36,17 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- **Requests answer you first.** "Request it" is now **Add my vote**. It
+  opens a sheet that says what you can try today (GSI, XDA, community
+  builds), explains that a request adds a vote rather than guaranteeing a
+  build, and only then opens GitHub. Phones that cannot be unlocked get the
+  explanation without a vote button.
+- **Device requests name the phone.** Requests now carry the brand, model,
+  model number and codename in the title, so they can be answered even when
+  a GitHub client drops the form.
+- **Better device matching.** OnePlus 8, 8 Pro, 8T, 9, 9 Pro, 9R and Nord
+  running stock OxygenOS, and the India POCO F5 (`marblein`), now match their
+  catalog entries.
 - **Dependency refresh.** Updated Flutter and Dart dependencies to their
   latest compatible versions (50 packages, including `cached_network_image`,
   `material_ui`, `sqflite`, `shared_preferences` and `url_launcher`).

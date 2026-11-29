@@ -1,0 +1,2 @@
+- GSI puslapis dabar patikrina jūsų telefoną ir nurodo, kurį vaizdą atsisiųsti. Telefonai, kurių negalima atrakinti, kaip ir daugelis Huawei, Honor, vivo ir US Samsung modelių, dabar gauna aiškų įspėjimą.
+- Dabar užklausose rodoma, ką galite išbandyti pirmiausia ir kur jūsų telefonas yra labiausiai pageidaujamų sąraše, taip pat gali pranešti, kai telefonas bus pridėtas.

@@ -5,9 +5,10 @@
 //          --json number,title,body,labels,reactionGroups,createdAt > all.json
 //        node tool/most_wanted.mjs all.json > body.md
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { requestKey } from './request_key.mjs';
 import { brandSlug, isRequest, loadIndex } from './triage_request.mjs';
+import { brandUnlock } from './triage_rules.mjs';
 
 const path = process.argv[2];
 if (!path) {
@@ -52,12 +53,13 @@ export function rank(issues) {
     g.issues.push(issue);
     g.votes += 1 + thumbs(issue);
     if (labels.includes('already-covered')) g.covered = true;
-    if (labels.includes('us-locked')) g.locked = true;
+    if (labels.includes('us-locked') || labels.includes('brand-locked')) g.locked = true;
     for (const l of labels) if (l.startsWith('brand:')) g.brands.set(l.slice(6), (g.brands.get(l.slice(6)) ?? 0) + 1);
     groups.set(key, g);
   }
   return [...groups.values()]
     .filter((g) => !g.covered && !g.locked)
+    .filter((g) => ![...g.brands.keys()].some((b) => brandUnlock.get(b) === 'blocked'))
     .filter((g) => {
       const codename = g.kind === 'codename' ? (index.lookup(g.key)?.codename ?? g.key) : '';
       return !(codename && (covered.has(norm(codename)) || covered.has(g.key)));
@@ -67,11 +69,17 @@ export function rank(issues) {
 
 function describe(g) {
   const known = g.kind === 'codename' ? index.lookup(g.key) : null;
-  const brand = [...g.brands.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || brandSlug(known?.b, index.brands) || '';
+  const reported = [...g.brands.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || '';
+  const brand = reported || brandSlug(known?.b, index.brands) || '';
+  // The dictionary reuses some codenames across makers (`a07`); when the
+  // reporters' brand disagrees with it, trust the reporters' own title.
+  const trustIndex = known && (!reported || brandSlug(known.b, index.brands) === reported);
+  const title = g.issues[0].title.replace(/^[^:]*:\s*/, '').replace(/\s*[[(].*$/, '').trim();
+  const maker = reported ? reported[0].toUpperCase() + reported.slice(1) : known?.b ?? '';
   const model = known?.n ?? '';
-  const name = known
-    ? known.b && !norm(model).startsWith(norm(known.b)) ? `${known.b} ${model}` : model
-    : g.issues[0].title.replace(/^[^:]*:\s*/, '').trim();
+  const name = trustIndex
+    ? maker && !norm(model).startsWith(norm(maker)) && !norm(model).startsWith(norm(known.b)) ? `${maker} ${model}` : model
+    : title;
   return { name: name.replace(/\|/g, '/').replace(/\s+/g, ' ').slice(0, 60) || g.key, brand, codename: known?.codename ?? (g.kind === 'codename' ? g.key : '') };
 }
 
@@ -94,4 +102,23 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     '| --- | --- | --- | --- | --- | --- |',
     ...rows,
   ].join('\n'));
+
+  // Machine-readable copy for the app: every ranked codename, not just the top.
+  const jsonAt = process.argv.indexOf('--json');
+  if (jsonAt > 0 && process.argv[jsonAt + 1]) {
+    const devices = {};
+    ranked.forEach((g, i) => {
+      const codename = describe(g).codename.toLowerCase();
+      if (!codename || devices[codename]) return;
+      devices[codename] = {
+        rank: i + 1,
+        votes: g.votes,
+        issue: Math.max(...g.issues.map((x) => x.number)),
+      };
+    });
+    writeFileSync(
+      process.argv[jsonAt + 1],
+      `${JSON.stringify({ _generatedAt: new Date().toISOString(), total: ranked.length, devices }, null, 1)}\n`,
+    );
+  }
 }

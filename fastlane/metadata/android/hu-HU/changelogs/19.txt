@@ -1,0 +1,2 @@
+- A GSI oldal most ellenőrzi telefonját, és megmondja, melyik képet töltse le. A nem feloldható telefonok, mint sok Huawei, Honor, vivo és US Samsung modell, most egyértelmű figyelmeztetést kapnak.
+- A kérések most megmutatják, hogy mit próbálhat ki először, és hol van a telefonja a legkeresettebbek listáján, és jelezhetik, ha telefonját hozzáadták.

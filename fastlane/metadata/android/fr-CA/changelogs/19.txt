@@ -1,0 +1,2 @@
+- La page GSI vérifie désormais votre téléphone et vous indique quelle image télécharger. Les téléphones qui ne peuvent pas être déverrouillés, comme de nombreux modèles Huawei, Honor, vivo et US Samsung, reçoivent désormais un avertissement clair.
+- Les demandes indiquent désormais ce que vous pouvez essayer en premier et où votre téléphone se classe sur la liste des produits les plus recherchés, et peuvent vous indiquer quand votre téléphone est ajouté.

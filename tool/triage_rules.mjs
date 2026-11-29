@@ -21,3 +21,5 @@ export const lockedModels = rules.lockedModels.map(({ region, pattern }) => ({
 }));
 
 export const lockCases = rules.lockCases;
+
+export const brandUnlock = new Map(Object.entries(rules.brandUnlock ?? {}));
