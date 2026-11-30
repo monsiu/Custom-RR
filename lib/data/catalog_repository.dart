@@ -30,7 +30,16 @@ import '../util/codename_aliases.dart';
 /// after the first frame. Mirrors [FreshnessRepository] so both data
 /// sources stay current without app updates.
 class CatalogRepository extends ChangeNotifier {
-  CatalogRepository._();
+  CatalogRepository._()
+      : _clientFactory = http.Client.new,
+        _retryDelay = const Duration(seconds: 2);
+
+  @visibleForTesting
+  CatalogRepository.forTesting({
+    http.Client Function()? clientFactory,
+    this._retryDelay = Duration.zero,
+  }) : _clientFactory = clientFactory ?? http.Client.new;
+
   static final CatalogRepository instance = CatalogRepository._();
 
   static const String _assetPath = 'assets/catalog.json';
@@ -40,7 +49,9 @@ class CatalogRepository extends ChangeNotifier {
   static const String _remoteUrl =
       'https://raw.githubusercontent.com/monsiu/Custom-RR/main/assets/catalog.json';
   static const Duration _remoteTimeout = Duration(seconds: 15);
-  static const Duration _retryDelay = Duration(seconds: 2);
+
+  final http.Client Function() _clientFactory;
+  final Duration _retryDelay;
   // Current catalog is under 1 MB. Leave ample room for growth while
   // preventing an accidental oversized response from being cached.
   static const int _maxRemoteBytes = 5 * 1024 * 1024;
@@ -157,7 +168,7 @@ class CatalogRepository extends ChangeNotifier {
   Future<bool> _tryFetchOnce() async {
     http.StreamedResponse? streamed;
     try {
-      final http.Client client = http.Client();
+      final http.Client client = _clientFactory();
       streamed = await client
           .send(http.Request('GET', Uri.parse(_remoteUrl)))
           .timeout(_remoteTimeout);
