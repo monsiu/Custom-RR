@@ -68,8 +68,14 @@ class UpdateCheckResult {
 /// "Check for updates" action. Only reads the public `releases/latest`
 /// endpoint so no authentication is required.
 class UpdateChecker {
-  UpdateChecker._();
+  UpdateChecker._() : _client = http.Client();
+
+  @visibleForTesting
+  UpdateChecker.withClient(this._client);
+
   static final UpdateChecker instance = UpdateChecker._();
+
+  final http.Client _client;
 
   static const String _repoOwner = 'monsiu';
   static const String _repoName = 'Custom-RR';
@@ -86,7 +92,7 @@ class UpdateChecker {
     final PackageInfo info = await PackageInfo.fromPlatform();
     final String current = info.version;
 
-    final http.Response response = await http
+    final http.Response response = await _client
         .get(
           _latestReleaseUri,
           headers: <String, String>{
