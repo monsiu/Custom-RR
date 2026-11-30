@@ -62,13 +62,13 @@ void main() {
       expect(offline.entryFor('dandelion')?.votes, 6, reason: 'served from cache');
     });
 
-    test('a 404 before the first publish leaves the list empty', () async {
+    test('a 404 before the first publish keeps the bundled fallback', () async {
       SharedPreferences.setMockInitialValues(<String, Object>{});
       final MostWantedRepository repo = MostWantedRepository(
         client: MockClient((http.Request r) async => http.Response('404', 404)),
       );
       await repo.load();
-      expect(repo.entryFor('dandelion'), isNull);
+      expect(repo.entryFor('dandelion')?.rank, 1);
     });
 
     test('mostWantedLine wording', () {

@@ -77,7 +77,7 @@ jobs:
       - run: flutter build apk --split-per-abi --release
       - uses: actions/upload-artifact@v6
         with:
-          name: app-release-apks
+          name: ci-debug-signed-apks
           path: build/app/outputs/flutter-apk/app-*-release.apk
           if-no-files-found: error
       - name: Build Play-variant verification APK

@@ -126,7 +126,7 @@ class UpdateChecker {
     final String publishedRaw = (body['published_at'] as String? ?? '').trim();
     final DateTime? published =
         publishedRaw.isEmpty ? null : DateTime.tryParse(publishedRaw);
-    final List<ReleaseAsset> assets = _parseAssets(body['assets']);
+    final List<ReleaseAsset> assets = parseAssets(body['assets']);
 
     return UpdateCheckResult(
       currentVersion: current,
@@ -140,7 +140,8 @@ class UpdateChecker {
     );
   }
 
-  static List<ReleaseAsset> _parseAssets(Object? raw) {
+  @visibleForTesting
+  static List<ReleaseAsset> parseAssets(Object? raw) {
     if (raw is! List) return const <ReleaseAsset>[];
     final List<ReleaseAsset> out = <ReleaseAsset>[];
     for (final Object? item in raw) {
@@ -149,6 +150,16 @@ class UpdateChecker {
       final String url =
           (item['browser_download_url'] as String? ?? '').trim();
       if (name.isEmpty || url.isEmpty) continue;
+      final Uri? downloadUri = Uri.tryParse(url);
+      if (downloadUri == null ||
+          downloadUri.scheme != 'https' ||
+          !<String>{
+            'github.com',
+            'objects.githubusercontent.com',
+            'release-assets.githubusercontent.com',
+          }.contains(downloadUri.host.toLowerCase())) {
+        continue;
+      }
       final int size = (item['size'] as num?)?.toInt() ?? 0;
       final String type = (item['content_type'] as String? ?? '').trim();
       out.add(ReleaseAsset(

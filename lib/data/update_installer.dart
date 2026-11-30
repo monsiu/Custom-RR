@@ -49,6 +49,7 @@ class InstallLaunchException implements Exception {
 /// GitHub release and hands it to the system package installer. Android-only;
 /// callers should gate UI on [isSupported].
 class UpdateInstaller {
+  static const int _maxApkBytes = 250 * 1024 * 1024;
   UpdateInstaller({
     DeviceInfoPlugin? deviceInfo,
     Dio? dio,
@@ -121,30 +122,57 @@ class UpdateInstaller {
     StreamController<DownloadProgress> controller,
     CancelToken? cancelToken,
   ) async {
+    File? partialFile;
+    final CancelToken downloadToken = CancelToken();
+    cancelToken?.whenCancel.then((DioException error) {
+      downloadToken.cancel(error);
+    });
     try {
+      if (asset.sizeBytes > _maxApkBytes) {
+        throw DownloadTooLargeException(asset.sizeBytes, _maxApkBytes);
+      }
       final Directory dir = await getTemporaryDirectory();
       final String safeName = asset.name.replaceAll(RegExp(r'[^A-Za-z0-9._-]'), '_');
       final File file = File('${dir.path}/$safeName');
+      partialFile = file;
       if (await file.exists()) {
         await file.delete();
       }
       await _dio.download(
         asset.downloadUrl,
         file.path,
-        cancelToken: cancelToken,
-        onReceiveProgress: (int received, int total) {
-          if (!controller.isClosed) {
-            controller.add(DownloadProgress(received, total));
-          }
-        },
+        cancelToken: downloadToken,
         options: Options(
           followRedirects: true,
+          receiveDataWhenStatusError: false,
+          // Enforced while streaming, including when the API omitted size.
+          // APKs for this app are far smaller than this ceiling.
+          receiveTimeout: const Duration(minutes: 5),
           headers: <String, String>{
             'Accept': 'application/octet-stream',
           },
         ),
+        onReceiveProgress: (int received, int total) {
+          if (received > _maxApkBytes) {
+            downloadToken.cancel('APK exceeds download size limit');
+          }
+          if (!controller.isClosed) {
+            controller.add(DownloadProgress(received, total));
+          }
+        },
       );
+      final int downloadedBytes = await file.length();
+      if (downloadedBytes > _maxApkBytes) {
+        await file.delete();
+        throw DownloadTooLargeException(downloadedBytes, _maxApkBytes);
+      }
       return file;
+    } catch (_) {
+      final File? file = partialFile;
+      if (file != null && await file.exists()) {
+        await file.delete();
+      }
+      rethrow;
     } finally {
       await controller.close();
     }
@@ -163,4 +191,12 @@ class UpdateInstaller {
       throw InstallLaunchException(result.message);
     }
   }
+}
+
+class DownloadTooLargeException implements Exception {
+  const DownloadTooLargeException(this.actualBytes, this.maximumBytes);
+  final int actualBytes;
+  final int maximumBytes;
+  @override
+  String toString() => 'APK exceeds maximum size of $maximumBytes bytes';
 }

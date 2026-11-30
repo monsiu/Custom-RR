@@ -1,7 +1,9 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:typed_data';
 
-import 'package:flutter/foundation.dart' show ChangeNotifier, compute;
+import 'package:flutter/foundation.dart'
+    show ChangeNotifier, compute, visibleForTesting;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -39,6 +41,9 @@ class CatalogRepository extends ChangeNotifier {
       'https://raw.githubusercontent.com/monsiu/Custom-RR/main/assets/catalog.json';
   static const Duration _remoteTimeout = Duration(seconds: 15);
   static const Duration _retryDelay = Duration(seconds: 2);
+  // Current catalog is under 1 MB. Leave ample room for growth while
+  // preventing an accidental oversized response from being cached.
+  static const int _maxRemoteBytes = 5 * 1024 * 1024;
 
   List<CatalogEntry> _roms = const <CatalogEntry>[];
   List<CatalogEntry> _recoveries = const <CatalogEntry>[];
@@ -150,11 +155,21 @@ class CatalogRepository extends ChangeNotifier {
   /// Single fetch attempt. Returns true if it succeeded and the payload
   /// was applied + cached. Never throws.
   Future<bool> _tryFetchOnce() async {
+    http.StreamedResponse? streamed;
     try {
-      final http.Response resp =
-          await http.get(Uri.parse(_remoteUrl)).timeout(_remoteTimeout);
-      if (resp.statusCode < 200 || resp.statusCode >= 300) return false;
-      final String body = resp.body;
+      final http.Client client = http.Client();
+      streamed = await client
+          .send(http.Request('GET', Uri.parse(_remoteUrl)))
+          .timeout(_remoteTimeout);
+      if (streamed.statusCode < 200 || streamed.statusCode >= 300) {
+        await streamed.stream.drain<void>();
+        return false;
+      }
+      final List<int>? responseBytes =
+          await readLimitedResponse(streamed.stream, _maxRemoteBytes);
+      client.close();
+      if (responseBytes == null) return false;
+      final String body = utf8.decode(responseBytes);
       if (body.isEmpty) return false;
       // Parse + validate on a background isolate before caching so we
       // don't poison the cache with garbage and don't jank the UI.
@@ -171,6 +186,19 @@ class CatalogRepository extends ChangeNotifier {
       // Offline, DNS, 5xx, parse error: keep whatever we already have.
       return false;
     }
+  }
+
+  @visibleForTesting
+  static Future<List<int>?> readLimitedResponse(
+    Stream<List<int>> stream,
+    int maximumBytes,
+  ) async {
+    final BytesBuilder bytes = BytesBuilder(copy: false);
+    await for (final List<int> chunk in stream) {
+      if (bytes.length + chunk.length > maximumBytes) return null;
+      bytes.add(chunk);
+    }
+    return bytes.takeBytes();
   }
 
   void _applyParsed(_ParsedCatalog parsed) {

@@ -5,6 +5,47 @@ import 'package:flutter_test/flutter_test.dart';
 /// We exercise the @visibleForTesting helpers directly so we never hit
 /// the GitHub API from CI.
 void main() {
+  group('UpdateChecker.parseAssets', () {
+    test('keeps HTTPS GitHub release assets and rejects other URLs', () {
+      final assets = UpdateChecker.parseAssets(<Object?>[
+        <String, Object?>{
+          'name': 'custom_rr-arm64-v8a.apk',
+          'browser_download_url': 'https://github.com/monsiu/Custom-RR/releases/download/v1/file.apk',
+          'size': 1024,
+        },
+        <String, Object?>{
+          'name': 'evil.apk',
+          'browser_download_url': 'https://example.com/evil.apk',
+        },
+        <String, Object?>{
+          'name': 'insecure.apk',
+          'browser_download_url': 'http://github.com/file.apk',
+        },
+        <String, Object?>{
+          'name': 'spoof.apk',
+          'browser_download_url': 'https://github.com.example.com/file.apk',
+        },
+      ]);
+
+      expect(assets, hasLength(1));
+      expect(assets.single.name, 'custom_rr-arm64-v8a.apk');
+    });
+
+    test('accepts GitHub release asset CDN URLs', () {
+      final assets = UpdateChecker.parseAssets(<Object?>[
+        <String, Object?>{
+          'name': 'one.apk',
+          'browser_download_url': 'https://objects.githubusercontent.com/file',
+        },
+        <String, Object?>{
+          'name': 'two.apk',
+          'browser_download_url': 'https://release-assets.githubusercontent.com/file',
+        },
+      ]);
+      expect(assets, hasLength(2));
+    });
+  });
+
   group('UpdateChecker.stripLeadingV', () {
     test('removes lowercase v', () {
       expect(UpdateChecker.stripLeadingV('v1.2.3'), '1.2.3');
