@@ -53,13 +53,16 @@ class UpdateInstaller {
   UpdateInstaller({
     DeviceInfoPlugin? deviceInfo,
     Dio? dio,
+    @visibleForTesting Future<Directory> Function()? getTempDir,
   })  : _deviceInfo = deviceInfo ?? DeviceInfoPlugin(),
-        _dio = dio ?? Dio();
+        _dio = dio ?? Dio(),
+        _getTempDir = getTempDir ?? getTemporaryDirectory;
 
   static final UpdateInstaller instance = UpdateInstaller();
 
   final DeviceInfoPlugin _deviceInfo;
   final Dio _dio;
+  final Future<Directory> Function() _getTempDir;
 
   /// True on Android (the only platform where APK side-loading makes sense).
   /// Always false in F-Droid and Play builds: those variants ship without the
@@ -78,6 +81,20 @@ class UpdateInstaller {
 
     final AndroidDeviceInfo info = await _deviceInfo.androidInfo;
     final List<String> abis = info.supportedAbis;
+    final ReleaseAsset? match = matchByAbi(apks, abis);
+    if (match == null) {
+      throw NoMatchingApkException(
+        abis,
+        apks.map((ReleaseAsset a) => a.name).toList(growable: false),
+      );
+    }
+    return match;
+  }
+
+  /// Picks the best asset from [apks] for the given [abis] (ordered by
+  /// preference), or null if no ABI match and no universal APK exists.
+  @visibleForTesting
+  static ReleaseAsset? matchByAbi(List<ReleaseAsset> apks, List<String> abis) {
     for (final String abi in abis) {
       // Match on `-<abi>-` or `-<abi>.apk` so we do not accidentally pick
       // `armeabi-v7a` when looking for `arm`.
@@ -95,10 +112,7 @@ class UpdateInstaller {
         return asset;
       }
     }
-    throw NoMatchingApkException(
-      abis,
-      apks.map((ReleaseAsset a) => a.name).toList(growable: false),
-    );
+    return null;
   }
 
   /// Downloads [asset] into the app's temporary directory and emits
@@ -131,7 +145,7 @@ class UpdateInstaller {
       if (asset.sizeBytes > _maxApkBytes) {
         throw DownloadTooLargeException(asset.sizeBytes, _maxApkBytes);
       }
-      final Directory dir = await getTemporaryDirectory();
+      final Directory dir = await _getTempDir();
       final String safeName = asset.name.replaceAll(RegExp(r'[^A-Za-z0-9._-]'), '_');
       final File file = File('${dir.path}/$safeName');
       partialFile = file;
