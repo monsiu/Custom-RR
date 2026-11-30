@@ -1,6 +1,11 @@
+import 'dart:convert';
+
 import 'package:custom_rr/data/freshness_repository.dart';
 import 'package:custom_rr/models.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 /// Unit tests for [FreshnessRepository] payload parsing. Uses
 /// [FreshnessRepository.load]'s `overrideJson` hook so the tests stay
@@ -103,6 +108,8 @@ void main() {
       expect(FreshnessStatus.parse('garbage'), FreshnessStatus.unknown);
     });
   });
+
+  _remoteFetchTests();
 }
 
 FreshnessInfo _info({required int daysAgo}) => FreshnessInfo(
@@ -112,3 +119,123 @@ FreshnessInfo _info({required int daysAgo}) => FreshnessInfo(
       version: '',
       source: '',
     );
+
+// ---------------------------------------------------------------------------
+// Remote fetch tests
+// ---------------------------------------------------------------------------
+
+const String _remotePayload = '''
+{
+  "_generatedAt": "2026-01-15T12:00:00Z",
+  "entries": {
+    "lineageos": {
+      "status": "active",
+      "lastBuild": "2026-01-14",
+      "daysAgo": 1,
+      "version": "21",
+      "source": "https://lineageos.org"
+    }
+  }
+}
+''';
+
+FreshnessRepository _repo({
+  Future<http.Response> Function(http.Request)? handler,
+}) =>
+    FreshnessRepository.forTesting(
+      client: handler == null ? null : MockClient(handler),
+    );
+
+void _remoteFetchTests() {
+group('FreshnessRepository remote fetch', () {
+  setUp(() {
+    SharedPreferences.setMockInitialValues(<String, Object>{});
+  });
+
+  test('successful fetch applies data and sets fetchStatus to ok', () async {
+    final repo = _repo(handler: (_) async => http.Response(_remotePayload, 200));
+    await repo.load(overrideJson: '{"entries": {}}');
+    expect(repo.forId('lineageos').status, FreshnessStatus.unknown);
+
+    await repo.refresh();
+
+    expect(repo.fetchStatus, FreshnessFetchStatus.ok);
+    expect(repo.hasCachedPayload, isTrue);
+    expect(repo.forId('lineageos').status, FreshnessStatus.active);
+  });
+
+  test('generatedAt is parsed from the remote payload', () async {
+    final repo = _repo(handler: (_) async => http.Response(_remotePayload, 200));
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    expect(repo.generatedAt, DateTime.parse('2026-01-15T12:00:00Z'));
+  });
+
+  test('non-2xx response sets fetchStatus to failed', () async {
+    final repo = _repo(handler: (_) async => http.Response('error', 500));
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    expect(repo.fetchStatus, FreshnessFetchStatus.failed);
+    expect(repo.hasCachedPayload, isFalse);
+  });
+
+  test('fetchStatus transitions idle -> loading -> ok', () async {
+    final repo = _repo(handler: (_) async => http.Response(_remotePayload, 200));
+    await repo.load(overrideJson: '{"entries": {}}');
+    expect(repo.fetchStatus, FreshnessFetchStatus.idle);
+
+    final statuses = <FreshnessFetchStatus>[];
+    repo.addListener(() => statuses.add(repo.fetchStatus));
+
+    await repo.refresh();
+
+    expect(statuses, [FreshnessFetchStatus.loading, FreshnessFetchStatus.ok]);
+  });
+
+  test('successful fetch writes payload to SharedPreferences', () async {
+    final repo = _repo(handler: (_) async => http.Response(_remotePayload, 200));
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    final sp = await SharedPreferences.getInstance();
+    final cached = sp.getString('freshness_json_v1');
+    expect(cached, isNotNull);
+    expect(json.decode(cached!)['entries'], contains('lineageos'));
+  });
+
+  test('failed fetch does not overwrite the SharedPreferences cache', () async {
+    final sp = await SharedPreferences.getInstance();
+    await sp.setString('freshness_json_v1', _remotePayload);
+
+    final repo = _repo(handler: (_) async => http.Response('error', 503));
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    expect(sp.getString('freshness_json_v1'), _remotePayload);
+  });
+
+  test('retry succeeds on the second attempt', () async {
+    var calls = 0;
+    final repo = _repo(handler: (_) async {
+      calls++;
+      if (calls == 1) return http.Response('error', 503);
+      return http.Response(_remotePayload, 200);
+    });
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    expect(repo.fetchStatus, FreshnessFetchStatus.ok);
+    expect(calls, 2);
+  });
+
+  test('all retries exhausted sets fetchStatus to failed', () async {
+    final repo = _repo(handler: (_) async => http.Response('error', 500));
+    await repo.load(overrideJson: '{"entries": {}}');
+    await repo.refresh();
+
+    expect(repo.fetchStatus, FreshnessFetchStatus.failed);
+  });
+});
+}

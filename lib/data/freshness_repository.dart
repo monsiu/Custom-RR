@@ -22,7 +22,16 @@ import '../models.dart';
 /// The remote fetch never blocks startup: callers `await load()` and get
 /// the best-available local data immediately; remote refresh happens after.
 class FreshnessRepository extends ChangeNotifier {
-  FreshnessRepository._();
+  FreshnessRepository._()
+      : _client = http.Client(),
+        _retryDelay = const Duration(seconds: 2);
+
+  @visibleForTesting
+  FreshnessRepository.forTesting({
+    http.Client? client,
+    this._retryDelay = Duration.zero,
+  }) : _client = client ?? http.Client();
+
   static final FreshnessRepository instance = FreshnessRepository._();
 
   static const String _assetPath = 'assets/freshness.json';
@@ -34,7 +43,9 @@ class FreshnessRepository extends ChangeNotifier {
   // which was firing the bogus "you're offline" dialog. 12 s + one
   // retry handles slow networks without making users wait forever.
   static const Duration _remoteTimeout = Duration(seconds: 12);
-  static const Duration _retryDelay = Duration(seconds: 2);
+
+  final http.Client _client;
+  final Duration _retryDelay;
 
   Map<String, FreshnessInfo> _byId = const <String, FreshnessInfo>{};
   DateTime? _generatedAt;
@@ -129,7 +140,7 @@ class FreshnessRepository extends ChangeNotifier {
   /// was applied + cached. Never throws.
   Future<bool> _tryFetchOnce() async {
     try {
-      final http.Response resp = await http
+      final http.Response resp = await _client
           .get(Uri.parse(_remoteUrl))
           .timeout(_remoteTimeout);
       if (resp.statusCode < 200 || resp.statusCode >= 300) return false;
