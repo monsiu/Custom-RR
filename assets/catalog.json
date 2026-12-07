@@ -1,6 +1,6 @@
 {
   "_generated": "tool/sync_catalog.dart",
-  "_generatedAt": "2026-11-22T10:28:02.911539Z",
+  "_generatedAt": "2026-12-07T20:40:42.835319Z",
   "roms": [
     {
       "id": "lineage",
@@ -94,6 +94,39 @@
         },
         {
           "brand": "Amazon",
+          "model": "Fire HD 10 (2023)",
+          "codename": "tungsten",
+          "models": [
+            "KFTUWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 (2022)",
+          "codename": "raspite",
+          "models": [
+            "KFRAWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 (2024)",
+          "codename": "raspite",
+          "models": [
+            "KFRAPWI",
+            "KFRASWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 Plus (2022)",
+          "codename": "raspite",
+          "models": [
+            "KFRAPWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
           "model": "Fire Max 11",
           "codename": "sunstone",
           "models": [
@@ -165,6 +198,11 @@
           "brand": "DroidLogic",
           "model": "Developer Kit (S905X4-B/K)",
           "codename": "ohm"
+        },
+        {
+          "brand": "DroidLogic",
+          "model": "Developer Kit (S905Y4)",
+          "codename": "oppen"
         },
         {
           "brand": "Dynalink",
@@ -1050,6 +1088,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -1412,6 +1459,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -1515,6 +1572,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -2489,6 +2554,16 @@
           "codename": "radxa02_tab"
         },
         {
+          "brand": "Radxa",
+          "model": "Zero 2 Pro (A311D, eMMC Only) [Android TV]",
+          "codename": "radxa02pro"
+        },
+        {
+          "brand": "Radxa",
+          "model": "Zero 2 Pro (A311D, eMMC Only) [Tablet]",
+          "codename": "radxa02pro_tab"
+        },
+        {
           "brand": "Razer",
           "model": "Edge 5G",
           "codename": "nicole",
@@ -3411,11 +3486,6 @@
           ]
         },
         {
-          "brand": "Walmart",
-          "model": "onn. TV Box 4K (2021)",
-          "codename": "dopinder"
-        },
-        {
           "brand": "Xiaomi",
           "model": "11 Lite 5G NE",
           "codename": "lisa",
@@ -3878,6 +3948,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -4062,6 +4137,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -4588,6 +4673,30 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5 Pro",
+          "codename": "elish",
+          "models": [
+            "M2105K81AC"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5 Pro 5G",
+          "codename": "enuma",
+          "models": [
+            "M2105K81C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Xiaomi TV Box S (2nd gen)",
           "codename": "jaws"
         },
@@ -4617,6 +4726,16 @@
           "brand": "Zinwa",
           "model": "Q25 Pro",
           "codename": "Q25"
+        },
+        {
+          "brand": "onn.",
+          "model": "4K Pro Streaming Device",
+          "codename": "SNA"
+        },
+        {
+          "brand": "onn.",
+          "model": "onn. TV Box 4K (2021)",
+          "codename": "dopinder"
         }
       ],
       "downloadLabel": "Official downloads",
@@ -9283,6 +9402,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -9467,6 +9591,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -9990,6 +10124,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Nokia",
@@ -11248,6 +11390,16 @@
             "moto g(6) play",
             "2303CRA44A",
             "2303ERA42L"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
           ]
         },
         {
@@ -13678,6 +13830,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -13862,6 +14019,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -14387,6 +14554,14 @@
           "codename": "onclite"
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
           "brand": "Motorola",
           "model": "Edge 30",
           "codename": "dubai",
@@ -14404,59 +14579,6 @@
           "brand": "Nothing",
           "model": "phone (2)",
           "codename": "phone2"
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8",
-          "codename": "oneplus8",
-          "models": [
-            "IN2010",
-            "IN2011",
-            "IN2013",
-            "IN2015"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8T",
-          "codename": "oneplus8t",
-          "models": [
-            "KB2000",
-            "KB2001",
-            "KB2003",
-            "KB2005"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8 Pro",
-          "codename": "oneplus8pro",
-          "models": [
-            "IN2020",
-            "IN2021",
-            "IN2023",
-            "IN2025"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "9 / 9 Pro",
-          "codename": "oneplus9",
-          "models": [
-            "LE2110",
-            "LE2111",
-            "LE2113",
-            "LE2115"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "9R",
-          "codename": "oneplus9r",
-          "models": [
-            "LE2100",
-            "LE2101"
-          ]
         },
         {
           "brand": "Xiaomi",
@@ -14914,6 +15036,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -15341,6 +15472,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -15444,6 +15585,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -16473,6 +16622,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -16657,6 +16811,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -17214,6 +17378,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Asus",
@@ -17822,6 +17994,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -18184,6 +18365,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -18287,6 +18478,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -19311,6 +19510,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -19495,6 +19699,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -20018,6 +20232,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -20442,6 +20664,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -20804,6 +21035,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -20907,6 +21148,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -21952,6 +22201,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -22136,6 +22390,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -22659,6 +22923,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Google",
@@ -23539,7 +23811,7 @@
         },
         {
           "brand": "Nothing",
-          "model": "Nothing CMF Phone 1",
+          "model": "CMF Phone 1",
           "codename": "Tetris",
           "models": [
             "A015"
@@ -24750,6 +25022,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -24934,6 +25211,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -25457,6 +25744,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -27575,6 +27870,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -28002,6 +28306,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -28120,6 +28434,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -30453,6 +30775,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -30637,6 +30964,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -31210,6 +31547,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "ZTE",
@@ -32577,6 +32922,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -33060,6 +33414,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -33190,6 +33554,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -35619,6 +35991,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -35803,6 +36180,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -36376,6 +36763,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Yandex",
@@ -37595,6 +37990,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -37957,6 +38361,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -38060,6 +38474,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -39105,6 +39527,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -39289,6 +39716,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -39812,6 +40249,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Samsung",
@@ -47181,6 +47626,15 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -47608,6 +48062,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -47711,6 +48175,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -48834,6 +49306,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -49018,6 +49495,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -49575,6 +50062,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Lenovo",
@@ -51447,6 +51942,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -51631,6 +52131,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -52246,6 +52756,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -52472,6 +52990,15 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
           ]
         },
         {
@@ -52935,6 +53462,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -53038,6 +53575,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -54610,6 +55155,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -54794,6 +55344,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -55409,6 +55969,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -56409,6 +56977,11 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F1",
           "codename": "beryllium",
           "models": [
@@ -56593,6 +57166,16 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -57150,6 +57733,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -57722,10 +58313,6 @@
       "imageAsset": "images/device_vsmart.png"
     },
     {
-      "name": "Walmart",
-      "imageAsset": "images/device_walmart.png"
-    },
-    {
       "name": "Wileyfox",
       "imageAsset": "images/device_wileyfox.png"
     },
@@ -57756,6 +58343,10 @@
     {
       "name": "Zinwa",
       "imageAsset": "images/device_zinwa.png"
+    },
+    {
+      "name": "onn.",
+      "imageAsset": "images/branding.png"
     }
   ]
 }
