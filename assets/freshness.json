@@ -1,13 +1,13 @@
 {
   "_generated": "tool/sync_freshness.dart",
-  "_generatedAt": "2026-12-16T01:42:59.673727Z",
+  "_generatedAt": "2026-12-16T16:27:54.114316Z",
   "_netCount": 17,
   "_curatedCount": 18,
   "entries": {
     "lineage": {
       "status": "active",
       "lastBuild": "2026-12-14",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "version": "LineageOS 24.0",
       "source": "https://download.lineageos.org/",
       "origin": "network"
@@ -15,7 +15,7 @@
     "crdroid": {
       "status": "active",
       "lastBuild": "2026-12-15",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "version": "crDroid (latest)",
       "source": "https://github.com/crdroidandroid/android_vendor_crDroidOTA",
       "origin": "network"
@@ -31,7 +31,7 @@
     "evolutionx": {
       "status": "active",
       "lastBuild": "2026-12-15",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "version": "Evolution X (latest)",
       "source": "https://github.com/Evolution-X/OTA",
       "origin": "network"
@@ -71,7 +71,7 @@
     "voltage": {
       "status": "active",
       "lastBuild": "2026-12-14",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "version": "VoltageOS (latest)",
       "source": "https://github.com/VoltageOS/android_vendor_voltageota",
       "origin": "network"
@@ -95,7 +95,7 @@
     "grapheneos": {
       "status": "active",
       "lastBuild": "2026-11-30",
-      "daysAgo": 15,
+      "daysAgo": 16,
       "version": "2026113000",
       "source": "https://grapheneos.org/releases",
       "origin": "network"
@@ -151,7 +151,7 @@
     "un1ca": {
       "status": "stale",
       "lastBuild": "2026-09-29",
-      "daysAgo": 77,
+      "daysAgo": 78,
       "version": "UN1CA 3.2.1",
       "source": "https://github.com/salvogiangri/UN1CA/releases",
       "origin": "network"
@@ -159,7 +159,7 @@
     "artisanrom": {
       "status": "active",
       "lastBuild": "2026-10-25",
-      "daysAgo": 51,
+      "daysAgo": 52,
       "version": "ArtisanROM Quant 4.0.2",
       "source": "https://github.com/ArtisanROM/ArtisanROM/releases",
       "origin": "network"
@@ -207,7 +207,7 @@
     "magisk": {
       "status": "active",
       "lastBuild": "2026-10-25",
-      "daysAgo": 51,
+      "daysAgo": 52,
       "version": "Magisk 31.1",
       "source": "https://github.com/topjohnwu/Magisk/releases",
       "origin": "network"
@@ -215,7 +215,7 @@
     "kernelsu": {
       "status": "active",
       "lastBuild": "2026-12-12",
-      "daysAgo": 3,
+      "daysAgo": 4,
       "version": "KernelSU 3.3.2",
       "source": "https://github.com/tiann/KernelSU/releases",
       "origin": "network"
