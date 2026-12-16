@@ -1,6 +1,6 @@
 {
- "_generatedAt": "2026-12-08T19:56:39.287Z",
- "total": 247,
+ "_generatedAt": "2026-12-16T03:22:42.576Z",
+ "total": 256,
  "devices": {
   "op535dl1": {
    "rank": 1,
@@ -9,8 +9,8 @@
   },
   "dandelion": {
    "rank": 2,
-   "votes": 6,
-   "issue": 448
+   "votes": 7,
+   "issue": 696
   },
   "a07": {
    "rank": 3,
@@ -127,863 +127,893 @@
    "votes": 3,
    "issue": 621
   },
-  "cattail": {
+  "asusi0051": {
    "rank": 26,
+   "votes": 2,
+   "issue": 706
+  },
+  "cancunn": {
+   "rank": 27,
+   "votes": 2,
+   "issue": 688
+  },
+  "cattail": {
+   "rank": 28,
    "votes": 2,
    "issue": 426
   },
   "coful": {
-   "rank": 27,
+   "rank": 29,
    "votes": 2,
    "issue": 128
   },
   "devonn": {
-   "rank": 28,
+   "rank": 30,
    "votes": 2,
    "issue": 523
   },
+  "dizi": {
+   "rank": 31,
+   "votes": 2,
+   "issue": 687
+  },
+  "flourite": {
+   "rank": 32,
+   "votes": 2,
+   "issue": 700
+  },
   "fogona": {
-   "rank": 29,
+   "rank": 33,
    "votes": 2,
    "issue": 633
   },
   "gta8": {
-   "rank": 30,
+   "rank": 34,
    "votes": 2,
    "issue": 204
   },
+  "i3223": {
+   "rank": 35,
+   "votes": 2,
+   "issue": 709
+  },
   "infinix-x6817": {
-   "rank": 31,
+   "rank": 36,
    "votes": 2,
    "issue": 123
   },
   "itel-a667l": {
-   "rank": 32,
+   "rank": 37,
    "votes": 2,
    "issue": 100
   },
   "kanesprout": {
-   "rank": 33,
+   "rank": 38,
    "votes": 2,
    "issue": 243
   },
   "lt9701": {
-   "rank": 34,
+   "rank": 39,
    "votes": 2,
    "issue": 626
   },
   "m12": {
-   "rank": 35,
+   "rank": 40,
    "votes": 2,
    "issue": 126
   },
   "nevada": {
-   "rank": 36,
+   "rank": 41,
    "votes": 2,
    "issue": 289
   },
   "op4bfb": {
-   "rank": 37,
+   "rank": 42,
    "votes": 2,
    "issue": 484
   },
   "op5e93l1": {
-   "rank": 38,
+   "rank": 43,
    "votes": 2,
    "issue": 613
   },
   "op5ea7l1": {
-   "rank": 39,
+   "rank": 44,
    "votes": 2,
    "issue": 286
   },
   "r9q": {
-   "rank": 40,
+   "rank": 45,
    "votes": 2,
    "issue": 393
   },
+  "rmx3191": {
+   "rank": 48,
+   "votes": 2,
+   "issue": 705
+  },
   "gta8wifi": {
-   "rank": 43,
+   "rank": 49,
    "votes": 2,
    "issue": 217
   },
   "tanzanite": {
-   "rank": 44,
+   "rank": 50,
    "votes": 2,
    "issue": 208
   },
+  "z5201t": {
+   "rank": 51,
+   "votes": 2,
+   "issue": 689
+  },
   "pd2039fexa8.2.27": {
-   "rank": 47,
+   "rank": 54,
    "votes": 2,
    "issue": 42
   },
   "403t431d": {
-   "rank": 48,
+   "rank": 55,
    "votes": 1,
    "issue": 199
   },
   "a03s": {
-   "rank": 49,
+   "rank": 56,
    "votes": 1,
    "issue": 328
   },
   "a146u1": {
-   "rank": 50,
+   "rank": 57,
    "votes": 1,
    "issue": 60
   },
   "a14xm": {
-   "rank": 51,
+   "rank": 58,
    "votes": 1,
    "issue": 107
   },
   "a16promax": {
-   "rank": 52,
+   "rank": 59,
    "votes": 1,
    "issue": 596
   },
   "a2corelte": {
-   "rank": 53,
+   "rank": 60,
    "votes": 1,
    "issue": 553
   },
   "a32x": {
-   "rank": 54,
+   "rank": 61,
    "votes": 1,
    "issue": 324
   },
   "a346b": {
-   "rank": 55,
+   "rank": 62,
    "votes": 1,
    "issue": 198
   },
   "a3core": {
-   "rank": 56,
+   "rank": 63,
    "votes": 1,
    "issue": 643
   },
   "a67lgen2": {
-   "rank": 57,
+   "rank": 64,
    "votes": 1,
    "issue": 354
   },
+  "a6pltektt": {
+   "rank": 65,
+   "votes": 1,
+   "issue": 702
+  },
   "air": {
-   "rank": 59,
+   "rank": 68,
    "votes": 1,
    "issue": 319
   },
   "aito": {
-   "rank": 60,
+   "rank": 69,
    "votes": 1,
    "issue": 131
   },
   "aligators5070": {
-   "rank": 62,
+   "rank": 71,
    "votes": 1,
    "issue": 451
   },
   "amethyst": {
-   "rank": 63,
+   "rank": 72,
    "votes": 1,
    "issue": 216
   },
   "arctic": {
-   "rank": 65,
+   "rank": 75,
    "votes": 1,
    "issue": 387
   },
-  "asusi0051": {
-   "rank": 66,
+  "b771f4dcc39b2eca": {
+   "rank": 76,
    "votes": 1,
-   "issue": 548
+   "issue": 699
   },
   "beryl": {
-   "rank": 67,
+   "rank": 77,
    "votes": 1,
    "issue": 134
   },
   "brax3": {
-   "rank": 70,
+   "rank": 80,
    "votes": 1,
    "issue": 283
   },
   "cancun": {
-   "rank": 71,
+   "rank": 81,
    "votes": 1,
    "issue": 196
   },
-  "cancunn": {
-   "rank": 72,
-   "votes": 1,
-   "issue": 378
-  },
   "cd10a2g": {
-   "rank": 73,
+   "rank": 82,
    "votes": 1,
    "issue": 630
   },
   "cezanne": {
-   "rank": 74,
+   "rank": 83,
    "votes": 1,
    "issue": 202
   },
   "classica55": {
-   "rank": 75,
+   "rank": 84,
    "votes": 1,
    "issue": 143
   },
   "op4f11l1": {
-   "rank": 76,
+   "rank": 85,
    "votes": 1,
    "issue": 236
   },
   "dash": {
-   "rank": 78,
+   "rank": 87,
    "votes": 1,
    "issue": 573
   },
-  "dizi": {
-   "rank": 79,
-   "votes": 1,
-   "issue": 220
-  },
   "elugax1": {
-   "rank": 82,
+   "rank": 90,
    "votes": 1,
    "issue": 406
   },
   "evergo": {
-   "rank": 83,
+   "rank": 91,
    "votes": 1,
    "issue": 113
   },
   "excalibur": {
-   "rank": 84,
+   "rank": 92,
    "votes": 1,
    "issue": 494
   },
-  "flourite": {
-   "rank": 85,
-   "votes": 1,
-   "issue": 450
-  },
   "galaxian": {
-   "rank": 86,
+   "rank": 93,
    "votes": 1,
    "issue": 644
   },
   "gale": {
-   "rank": 87,
+   "rank": 94,
    "votes": 1,
    "issue": 485
   },
   "gold": {
-   "rank": 88,
+   "rank": 95,
    "votes": 1,
    "issue": 510
   },
   "gq3103rh2": {
-   "rank": 89,
+   "rank": 96,
    "votes": 1,
    "issue": 225
   },
   "gsjshaha": {
-   "rank": 90,
+   "rank": 97,
    "votes": 1,
    "issue": 103
   },
   "gta9p": {
-   "rank": 91,
+   "rank": 98,
    "votes": 1,
    "issue": 539
   },
+  "h13pro": {
+   "rank": 99,
+   "votes": 1,
+   "issue": 685
+  },
   "heroqlteatt": {
-   "rank": 92,
+   "rank": 100,
    "votes": 1,
    "issue": 424
   },
   "hndnpx": {
-   "rank": 93,
+   "rank": 101,
    "votes": 1,
    "issue": 79
   },
   "hot40pro": {
-   "rank": 94,
+   "rank": 102,
    "votes": 1,
    "issue": 467
   },
   "i2214": {
-   "rank": 95,
+   "rank": 103,
    "votes": 1,
    "issue": 145
   },
   "infinixmt6762d": {
-   "rank": 98,
+   "rank": 106,
    "votes": 1,
    "issue": 318
   },
   "x650": {
-   "rank": 99,
+   "rank": 107,
    "votes": 1,
    "issue": 469
   },
   "infinix-x6525": {
-   "rank": 100,
+   "rank": 108,
    "votes": 1,
    "issue": 660
   },
   "infinix-x6528b": {
-   "rank": 101,
+   "rank": 109,
    "votes": 1,
    "issue": 337
   },
   "infinix-x6532c": {
-   "rank": 102,
+   "rank": 110,
    "votes": 1,
    "issue": 312
   },
   "infinix-x657b": {
-   "rank": 103,
+   "rank": 111,
    "votes": 1,
    "issue": 291
   },
   "infinix-x6728": {
-   "rank": 104,
+   "rank": 112,
    "votes": 1,
    "issue": 305
   },
   "infinix-x682b": {
-   "rank": 105,
+   "rank": 113,
    "votes": 1,
    "issue": 210
   },
   "infinix-x6833b": {
-   "rank": 106,
+   "rank": 114,
    "votes": 1,
    "issue": 130
   },
   "infinix-x6852": {
-   "rank": 107,
+   "rank": 115,
    "votes": 1,
    "issue": 488
   },
   "infinix-x6881": {
-   "rank": 108,
+   "rank": 116,
    "votes": 1,
    "issue": 365
   },
   "itel-p10003l": {
-   "rank": 110,
+   "rank": 118,
    "votes": 1,
    "issue": 555
   },
   "j7maxlte": {
-   "rank": 112,
+   "rank": 120,
    "votes": 1,
    "issue": 576
   },
   "java": {
-   "rank": 113,
+   "rank": 121,
    "votes": 1,
    "issue": 154
   },
   "karna": {
-   "rank": 114,
+   "rank": 122,
    "votes": 1,
    "issue": 436
   },
   "katyusha": {
-   "rank": 115,
+   "rank": 123,
    "votes": 1,
    "issue": 182
   },
   "klimt": {
-   "rank": 116,
+   "rank": 124,
    "votes": 1,
    "issue": 77
   },
   "kunzite": {
-   "rank": 117,
+   "rank": 125,
    "votes": 1,
    "issue": 284
   },
   "l5006c": {
-   "rank": 118,
+   "rank": 126,
    "votes": 1,
    "issue": 280
   },
   "lamy": {
-   "rank": 119,
+   "rank": 127,
    "votes": 1,
    "issue": 110
   },
   "lapis": {
-   "rank": 120,
+   "rank": 128,
    "votes": 1,
    "issue": 132
   },
   "laurus": {
-   "rank": 121,
+   "rank": 129,
    "votes": 1,
    "issue": 117
   },
   "lifephonehero": {
-   "rank": 122,
+   "rank": 130,
    "votes": 1,
    "issue": 597
   },
   "light": {
-   "rank": 123,
+   "rank": 131,
    "votes": 1,
    "issue": 320
   },
   "linageos": {
-   "rank": 124,
+   "rank": 132,
    "votes": 1,
    "issue": 489
   },
   "lisbon": {
-   "rank": 125,
+   "rank": 133,
    "votes": 1,
    "issue": 164
   },
   "lxx518": {
-   "rank": 126,
+   "rank": 134,
    "votes": 1,
    "issue": 293
   },
   "malmo": {
-   "rank": 127,
+   "rank": 135,
    "votes": 1,
    "issue": 270
   },
   "manila": {
-   "rank": 128,
+   "rank": 136,
    "votes": 1,
    "issue": 388
   },
   "maui": {
-   "rank": 129,
+   "rank": 137,
    "votes": 1,
    "issue": 159
   },
   "meizunote22": {
-   "rank": 130,
+   "rank": 138,
    "votes": 1,
    "issue": 149
   },
   "merc": {
-   "rank": 131,
+   "rank": 139,
    "votes": 1,
    "issue": 640
   },
   "metroid": {
-   "rank": 132,
+   "rank": 140,
    "votes": 1,
    "issue": 152
   },
   "mi439/olive": {
-   "rank": 133,
+   "rank": 141,
    "votes": 1,
    "issue": 144
   },
   "monai": {
-   "rank": 135,
+   "rank": 143,
    "votes": 1,
    "issue": 161
   },
   "mxgg64ww": {
-   "rank": 139,
+   "rank": 147,
    "votes": 1,
    "issue": 648
   },
   "nice": {
-   "rank": 140,
+   "rank": 148,
    "votes": 1,
    "issue": 410
   },
   "obsidian": {
-   "rank": 141,
+   "rank": 149,
    "votes": 1,
    "issue": 70
   },
   "oddsolutionsbuilds": {
-   "rank": 142,
+   "rank": 150,
    "votes": 1,
    "issue": 682
   },
   "oneplusn10": {
-   "rank": 144,
+   "rank": 152,
    "votes": 1,
    "issue": 81
   },
   "onntablet10.4": {
-   "rank": 145,
+   "rank": 153,
    "votes": 1,
    "issue": 326
   },
   "op4bdcl1": {
-   "rank": 146,
+   "rank": 154,
    "votes": 1,
    "issue": 403
   },
   "op4f2f": {
-   "rank": 147,
+   "rank": 155,
    "votes": 1,
    "issue": 460
   },
   "op4f81l1": {
-   "rank": 148,
+   "rank": 156,
    "votes": 1,
    "issue": 453
   },
   "op516fl1": {
-   "rank": 149,
+   "rank": 157,
    "votes": 1,
    "issue": 600
   },
   "op5303": {
-   "rank": 150,
+   "rank": 158,
    "votes": 1,
    "issue": 371
   },
   "op533fl1": {
-   "rank": 151,
+   "rank": 159,
    "votes": 1,
    "issue": 120
   },
   "op571f": {
-   "rank": 152,
+   "rank": 160,
    "votes": 1,
    "issue": 197
   },
   "op5759l1": {
-   "rank": 153,
+   "rank": 161,
    "votes": 1,
    "issue": 170
   },
   "op595dl1": {
-   "rank": 154,
+   "rank": 162,
    "votes": 1,
    "issue": 62
   },
   "op5a0bl1": {
-   "rank": 155,
+   "rank": 163,
    "votes": 1,
    "issue": 296
   },
   "op5ef7l1": {
-   "rank": 156,
+   "rank": 164,
    "votes": 1,
    "issue": 477
   },
   "op6117l1": {
-   "rank": 157,
+   "rank": 165,
    "votes": 1,
    "issue": 512
   },
   "oulu": {
-   "rank": 163,
+   "rank": 171,
    "votes": 1,
    "issue": 139
   },
   "p616f05": {
-   "rank": 164,
+   "rank": 172,
    "votes": 1,
    "issue": 638
   },
   "p780f01": {
-   "rank": 165,
+   "rank": 173,
    "votes": 1,
    "issue": 515
   },
   "p820f03": {
-   "rank": 166,
+   "rank": 174,
    "votes": 1,
    "issue": 151
   },
   "p963f65": {
-   "rank": 167,
+   "rank": 175,
    "votes": 1,
    "issue": 479
   },
   "pacmanpro": {
-   "rank": 168,
+   "rank": 176,
    "votes": 1,
    "issue": 173
   },
   "pbam00": {
-   "rank": 169,
+   "rank": 177,
    "votes": 1,
    "issue": 90
   },
   "pd2352": {
-   "rank": 170,
+   "rank": 178,
    "votes": 1,
    "issue": 109
   },
   "penangf": {
-   "rank": 171,
+   "rank": 179,
    "votes": 1,
    "issue": 540
   },
   "peux": {
-   "rank": 172,
+   "rank": 180,
    "votes": 1,
    "issue": 187
   },
   "pnangn": {
-   "rank": 178,
+   "rank": 186,
    "votes": 1,
    "issue": 211
   },
   "portov": {
-   "rank": 179,
+   "rank": 187,
    "votes": 1,
    "issue": 380
   },
   "powerarmor18t": {
-   "rank": 180,
+   "rank": 188,
    "votes": 1,
    "issue": 554
   },
   "pq82a02": {
-   "rank": 181,
+   "rank": 189,
    "votes": 1,
    "issue": 547
   },
   "q2q": {
-   "rank": 182,
+   "rank": 190,
    "votes": 1,
    "issue": 75
   },
   "q6q": {
-   "rank": 183,
+   "rank": 191,
    "votes": 1,
    "issue": 614
   },
   "r0q": {
-   "rank": 184,
+   "rank": 192,
    "votes": 1,
    "issue": 140
   },
   "raptor5g": {
-   "rank": 185,
+   "rank": 193,
    "votes": 1,
    "issue": 112
   },
   "re5ca6l1": {
-   "rank": 186,
+   "rank": 194,
    "votes": 1,
    "issue": 177
   },
   "re6054": {
-   "rank": 187,
+   "rank": 195,
    "votes": 1,
    "issue": 219
   },
   "re6458l1": {
-   "rank": 188,
+   "rank": 196,
    "votes": 1,
    "issue": 399
   },
   "re646fl1": {
-   "rank": 189,
+   "rank": 197,
    "votes": 1,
    "issue": 420
   },
   "re8ddcl1": {
-   "rank": 190,
+   "rank": 198,
    "votes": 1,
    "issue": 628
   },
   "ree2adl1": {
-   "rank": 197,
+   "rank": 205,
    "votes": 1,
    "issue": 87
   },
   "rku": {
-   "rank": 200,
+   "rank": 208,
    "votes": 1,
    "issue": 455
   },
   "rm67685": {
-   "rank": 201,
+   "rank": 209,
    "votes": 1,
    "issue": 462
   },
   "rmx1825": {
-   "rank": 202,
+   "rank": 210,
    "votes": 1,
    "issue": 429
   },
   "rmx2111l1": {
-   "rank": 203,
+   "rank": 211,
    "votes": 1,
    "issue": 641
   },
   "rmx2151l1": {
-   "rank": 204,
+   "rank": 212,
    "votes": 1,
    "issue": 136
   },
   "rmx2193": {
-   "rank": 206,
+   "rank": 214,
    "votes": 1,
    "issue": 135
   },
   "rmx3171": {
-   "rank": 207,
+   "rank": 215,
    "votes": 1,
    "issue": 673
   },
   "rmx3195": {
-   "rank": 208,
+   "rank": 216,
    "votes": 1,
    "issue": 237
   },
   "s19maxprosedge": {
-   "rank": 210,
+   "rank": 218,
    "votes": 1,
    "issue": 538
   },
   "s911u": {
-   "rank": 211,
+   "rank": 219,
    "votes": 1,
    "issue": 323
   },
   "sma32b": {
-   "rank": 212,
+   "rank": 220,
    "votes": 1,
    "issue": 439
   },
   "smf968b/ds": {
-   "rank": 213,
+   "rank": 221,
    "votes": 1,
    "issue": 114
   },
   "sms731u/r13s": {
-   "rank": 214,
+   "rank": 222,
    "votes": 1,
    "issue": 33
   },
   "sog01": {
-   "rank": 215,
+   "rank": 223,
    "votes": 1,
    "issue": 179
   },
   "sog05japanesecarriervariant": {
-   "rank": 216,
+   "rank": 224,
    "votes": 1,
    "issue": 478
   },
   "tank3": {
-   "rank": 218,
+   "rank": 226,
    "votes": 1,
    "issue": 251
   },
   "tb310fu": {
-   "rank": 219,
+   "rank": 228,
    "votes": 1,
    "issue": 612
   },
   "tb336fu": {
-   "rank": 220,
+   "rank": 229,
    "votes": 1,
    "issue": 40
   },
   "tb373fu": {
-   "rank": 221,
+   "rank": 230,
    "votes": 1,
    "issue": 189
   },
   "tecno-bg6s": {
-   "rank": 223,
+   "rank": 232,
    "votes": 1,
    "issue": 620
   },
   "tecno-ke5k": {
-   "rank": 224,
+   "rank": 233,
    "votes": 1,
    "issue": 229
   },
   "tecno-kf6p": {
-   "rank": 225,
+   "rank": 234,
    "votes": 1,
    "issue": 317
   },
   "tecno-kl4": {
-   "rank": 226,
+   "rank": 235,
    "votes": 1,
    "issue": 373
   },
   "tecno-kl6": {
-   "rank": 227,
+   "rank": 236,
    "votes": 1,
    "issue": 413
   },
   "km6": {
-   "rank": 228,
+   "rank": 237,
    "votes": 1,
    "issue": 507
   },
   "tecno-lg6n": {
-   "rank": 229,
+   "rank": 238,
    "votes": 1,
    "issue": 624
   },
   "tecno-li6": {
-   "rank": 230,
+   "rank": 239,
    "votes": 1,
    "issue": 292
   },
   "tides": {
-   "rank": 231,
+   "rank": 240,
    "votes": 1,
    "issue": 445
   },
   "vegas": {
-   "rank": 232,
+   "rank": 241,
    "votes": 1,
    "issue": 194
   },
   "venturi": {
-   "rank": 233,
+   "rank": 242,
    "votes": 1,
    "issue": 310
   },
   "x666": {
-   "rank": 234,
+   "rank": 243,
    "votes": 1,
    "issue": 148
   },
   "x6831": {
-   "rank": 235,
+   "rank": 244,
    "votes": 1,
    "issue": 228
   },
+  "xt22112": {
+   "rank": 251,
+   "votes": 1,
+   "issue": 686
+  },
   "xt2311dl": {
-   "rank": 242,
+   "rank": 252,
    "votes": 1,
    "issue": 522
   },
   "xt24271": {
-   "rank": 243,
+   "rank": 253,
    "votes": 1,
    "issue": 452
   },
   "xt2513v": {
-   "rank": 244,
+   "rank": 254,
    "votes": 1,
    "issue": 223
   },
-  "z5201t": {
-   "rank": 246,
-   "votes": 1,
-   "issue": 639
-  },
   "ztez2577": {
-   "rank": 247,
+   "rank": 256,
    "votes": 1,
    "issue": 457
   }
