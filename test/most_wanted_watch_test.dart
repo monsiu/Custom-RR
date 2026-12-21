@@ -5,6 +5,7 @@ import 'package:custom_rr/data/catalog_repository.dart';
 import 'package:custom_rr/data/most_wanted_repository.dart';
 import 'package:custom_rr/data/watched_devices_repository.dart';
 import 'package:custom_rr/widgets/device_request_sheet.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -64,11 +65,20 @@ void main() {
 
     test('a 404 before the first publish keeps the bundled fallback', () async {
       SharedPreferences.setMockInitialValues(<String, Object>{});
+      final Map<String, dynamic> bundled = json.decode(
+        await rootBundle.loadString('assets/most_wanted.json'),
+      ) as Map<String, dynamic>;
+      final Map<String, dynamic> devices =
+          bundled['devices'] as Map<String, dynamic>;
+      final String codename = devices.keys.first;
+      final Map<String, dynamic> expected =
+          devices[codename] as Map<String, dynamic>;
       final MostWantedRepository repo = MostWantedRepository(
         client: MockClient((http.Request r) async => http.Response('404', 404)),
       );
       await repo.load();
-      expect(repo.entryFor('dandelion')?.rank, 1);
+      expect(repo.entryFor(codename)?.rank, expected['rank']);
+      expect(repo.entryFor(codename)?.votes, expected['votes']);
     });
 
     test('mostWantedLine wording', () {
