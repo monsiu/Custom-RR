@@ -1,6 +1,6 @@
 {
   "_generated": "tool/sync_catalog.dart",
-  "_generatedAt": "2026-11-22T10:28:02.911539Z",
+  "_generatedAt": "2026-12-21T16:46:32.283251Z",
   "roms": [
     {
       "id": "lineage",
@@ -86,10 +86,75 @@
         },
         {
           "brand": "AYN",
+          "model": "Odin3 Portal",
+          "codename": "odin3portal",
+          "models": [
+            "Odin3Portal"
+          ]
+        },
+        {
+          "brand": "AYN",
           "model": "Thor",
           "codename": "odin2thor",
           "models": [
             "Thor"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire 7 (2022)",
+          "codename": "quartz",
+          "models": [
+            "KFQUWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 10 (2023)",
+          "codename": "tungsten",
+          "models": [
+            "KFTUWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 (2020)",
+          "codename": "onix",
+          "models": [
+            "KFONWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 (2022)",
+          "codename": "raspite",
+          "models": [
+            "KFRAWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 (2024)",
+          "codename": "raspite",
+          "models": [
+            "KFRAPWI",
+            "KFRASWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 Plus (2020)",
+          "codename": "onix",
+          "models": [
+            "KFONWI"
+          ]
+        },
+        {
+          "brand": "Amazon",
+          "model": "Fire HD 8 Plus (2022)",
+          "codename": "raspite",
+          "models": [
+            "KFRAPWI"
           ]
         },
         {
@@ -167,6 +232,11 @@
           "codename": "ohm"
         },
         {
+          "brand": "DroidLogic",
+          "model": "Developer Kit (S905Y4)",
+          "codename": "oppen"
+        },
+        {
           "brand": "Dynalink",
           "model": "TV Box 4K (2021)",
           "codename": "wade"
@@ -225,6 +295,15 @@
         {
           "brand": "Fairphone",
           "model": "The Fairphone (Gen. 6)",
+          "codename": "FP6",
+          "models": [
+            "FP6",
+            "Fairphone 6"
+          ]
+        },
+        {
+          "brand": "Fairphone",
+          "model": "The Fairphone (Gen. 6+)",
           "codename": "FP6",
           "models": [
             "FP6",
@@ -471,6 +550,14 @@
           "model": "Pixel 9a",
           "codename": "tegu",
           "forumUrl": "https://xdaforums.com/f/google-pixel-9a.12927/?prefix_id=33"
+        },
+        {
+          "brand": "Google",
+          "model": "Pixel C (Linux 4.9)",
+          "codename": "sphynx",
+          "models": [
+            "dragon"
+          ]
         },
         {
           "brand": "Google",
@@ -1050,6 +1137,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -1412,6 +1516,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -1515,6 +1629,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -2469,6 +2591,14 @@
           ]
         },
         {
+          "brand": "Oppo",
+          "model": "Find X",
+          "codename": "findx",
+          "models": [
+            "PAFM00"
+          ]
+        },
+        {
           "brand": "Radxa",
           "model": "Zero (S905Y2, eMMC Only) [Android TV]",
           "codename": "radxa0"
@@ -2487,6 +2617,16 @@
           "brand": "Radxa",
           "model": "Zero 2 (S905D3, eMMC Only) [Tablet]",
           "codename": "radxa02_tab"
+        },
+        {
+          "brand": "Radxa",
+          "model": "Zero 2 Pro (A311D, eMMC Only) [Android TV]",
+          "codename": "radxa02pro"
+        },
+        {
+          "brand": "Radxa",
+          "model": "Zero 2 Pro (A311D, eMMC Only) [Tablet]",
+          "codename": "radxa02pro_tab"
         },
         {
           "brand": "Razer",
@@ -2582,6 +2722,14 @@
           "codename": "RP6",
           "models": [
             "RP6"
+          ]
+        },
+        {
+          "brand": "Retroid Pocket",
+          "model": "Retroid Pocket Duo",
+          "codename": "RPDuo",
+          "models": [
+            "RPDuo"
           ]
         },
         {
@@ -3255,6 +3403,7 @@
           "codename": "pdx257",
           "forumUrl": "https://xdaforums.com/f/sony-xperia-10-vii.12986/?prefix_id=33",
           "models": [
+            "XQ-FE44",
             "XQ-FE54",
             "XQ-FE72"
           ]
@@ -3264,6 +3413,7 @@
           "model": "Xperia 10 VIII",
           "codename": "pdx268",
           "models": [
+            "XQ-GH44",
             "XQ-GH54",
             "XQ-GH74"
           ]
@@ -3409,11 +3559,6 @@
           "models": [
             "V430E"
           ]
-        },
-        {
-          "brand": "Walmart",
-          "model": "onn. TV Box 4K (2021)",
-          "codename": "dopinder"
         },
         {
           "brand": "Xiaomi",
@@ -3736,6 +3881,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -3760,6 +3916,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -3875,6 +4041,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -4065,6 +4236,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -4200,6 +4381,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -4588,6 +4790,39 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5",
+          "codename": "nabu",
+          "models": [
+            "21051182G",
+            "21051182C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5 Pro",
+          "codename": "elish",
+          "models": [
+            "M2105K81AC"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5 Pro 5G",
+          "codename": "enuma",
+          "models": [
+            "M2105K81C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Xiaomi TV Box S (2nd gen)",
           "codename": "jaws"
         },
@@ -4617,6 +4852,16 @@
           "brand": "Zinwa",
           "model": "Q25 Pro",
           "codename": "Q25"
+        },
+        {
+          "brand": "onn.",
+          "model": "4K Pro Streaming Device",
+          "codename": "SNA"
+        },
+        {
+          "brand": "onn.",
+          "model": "onn. TV Box 4K (2021)",
+          "codename": "dopinder"
         }
       ],
       "downloadLabel": "Official downloads",
@@ -6113,11 +6358,32 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9T",
           "codename": "davinci",
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -6378,6 +6644,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -6710,6 +6997,15 @@
           ]
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi Pad 5",
+          "codename": "nabu",
+          "models": [
+            "21051182G",
+            "21051182C"
+          ]
+        },
+        {
           "brand": "Yandex",
           "model": "Phone",
           "codename": "Amber",
@@ -6783,11 +7079,6 @@
           "models": [
             "begonia"
           ]
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Xiaomi MI9",
-          "codename": "cepheus"
         },
         {
           "brand": "Xiaomi",
@@ -6896,15 +7187,6 @@
         },
         {
           "brand": "Xiaomi",
-          "model": "Xiaomi Pad 5",
-          "codename": "nabu",
-          "models": [
-            "21051182C",
-            "21051182G"
-          ]
-        },
-        {
-          "brand": "Xiaomi",
           "model": "Mi Max 2",
           "codename": "oxygen"
         },
@@ -6915,15 +7197,6 @@
           "models": [
             "A500",
             "A501"
-          ]
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "MI9T Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -9154,6 +9427,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -9178,6 +9462,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -9280,6 +9574,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -9470,6 +9769,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -9605,6 +9914,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -9992,6 +10322,14 @@
           "codename": "onclite"
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
           "brand": "Nokia",
           "model": "6.1 Plus",
           "codename": "DRG"
@@ -10200,11 +10538,6 @@
           "models": [
             "Eco Smart Display"
           ]
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Mi 9",
-          "codename": "cepheus"
         },
         {
           "brand": "Motorola",
@@ -10535,15 +10868,6 @@
           "brand": "Realme",
           "model": "5 / 5s / 5i",
           "codename": "r5x"
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Redmi K20 Pro / Mi 9T Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
-          ]
         },
         {
           "brand": "Xiaomi",
@@ -11248,6 +11572,16 @@
             "moto g(6) play",
             "2303CRA44A",
             "2303ERA42L"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
           ]
         },
         {
@@ -11959,6 +12293,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -11974,6 +12319,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -12133,6 +12488,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -12343,20 +12719,6 @@
             "24069RA21C",
             "24069PC21G",
             "24069PC21I"
-          ]
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Mi 9",
-          "codename": "cepheus"
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Mi 9T Pro / Redmi K20 Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -13549,6 +13911,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -13573,6 +13946,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -13675,6 +14058,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -13865,6 +14253,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -14000,6 +14398,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -14387,6 +14806,14 @@
           "codename": "onclite"
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
           "brand": "Motorola",
           "model": "Edge 30",
           "codename": "dubai",
@@ -14404,59 +14831,6 @@
           "brand": "Nothing",
           "model": "phone (2)",
           "codename": "phone2"
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8",
-          "codename": "oneplus8",
-          "models": [
-            "IN2010",
-            "IN2011",
-            "IN2013",
-            "IN2015"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8T",
-          "codename": "oneplus8t",
-          "models": [
-            "KB2000",
-            "KB2001",
-            "KB2003",
-            "KB2005"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "8 Pro",
-          "codename": "oneplus8pro",
-          "models": [
-            "IN2020",
-            "IN2021",
-            "IN2023",
-            "IN2025"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "9 / 9 Pro",
-          "codename": "oneplus9",
-          "models": [
-            "LE2110",
-            "LE2111",
-            "LE2113",
-            "LE2115"
-          ]
-        },
-        {
-          "brand": "OnePlus",
-          "model": "9R",
-          "codename": "oneplus9r",
-          "models": [
-            "LE2100",
-            "LE2101"
-          ]
         },
         {
           "brand": "Xiaomi",
@@ -14914,6 +15288,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -15341,6 +15732,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -15444,6 +15845,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -16339,6 +16748,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -16363,6 +16783,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -16470,6 +16900,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -16660,6 +17095,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 4 (India)",
           "codename": "Mi8937",
           "models": [
@@ -16771,6 +17216,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -17216,6 +17682,14 @@
           "codename": "onclite"
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
           "brand": "Asus",
           "model": "Zenfone 5",
           "codename": "X00QD"
@@ -17352,15 +17826,6 @@
           "brand": "Xiaomi",
           "model": "Redmi Note 10",
           "codename": "mojito"
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Redmi K20 Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
-          ]
         },
         {
           "brand": "Xiaomi",
@@ -17822,6 +18287,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -18184,6 +18666,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -18287,6 +18779,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -19177,6 +19677,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -19201,6 +19712,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -19308,6 +19829,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -19498,6 +20024,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -19633,6 +20169,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -20018,6 +20575,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -20442,6 +21007,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -20804,6 +21386,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -20907,6 +21499,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -21823,6 +22423,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -21847,6 +22458,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -21949,6 +22570,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -22139,6 +22765,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -22274,6 +22910,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -22661,6 +23318,14 @@
           "codename": "onclite"
         },
         {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
+        },
+        {
           "brand": "Google",
           "model": "Pixel Tablet",
           "codename": "tangorpro"
@@ -22832,11 +23497,6 @@
             "SM-P610",
             "SM-P610X"
           ]
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Mi 9",
-          "codename": "cepheus"
         },
         {
           "brand": "Xiaomi",
@@ -23076,6 +23736,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "POCO F3",
           "codename": "alioth",
           "forumUrl": "https://xdaforums.com/f/xiaomi-poco-f3-xiaomi-mi-11x-redmi-k40.12161/?prefix_id=33",
@@ -23200,6 +23870,27 @@
           "codename": "Mi439",
           "models": [
             "M2001C3K3I"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -23409,15 +24100,6 @@
         },
         {
           "brand": "Xiaomi",
-          "model": "Redmi K20 Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
-          ]
-        },
-        {
-          "brand": "Xiaomi",
           "model": "Redmi 5 Plus",
           "codename": "vince",
           "models": [
@@ -23539,7 +24221,7 @@
         },
         {
           "brand": "Nothing",
-          "model": "Nothing CMF Phone 1",
+          "model": "CMF Phone 1",
           "codename": "Tetris",
           "models": [
             "A015"
@@ -24621,6 +25303,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -24645,6 +25338,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -24747,6 +25450,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -24937,6 +25645,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -25072,6 +25790,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -25457,6 +26196,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -26381,6 +27128,15 @@
           ]
         },
         {
+          "brand": "Fairphone",
+          "model": "The Fairphone (Gen. 6+)",
+          "codename": "FP6",
+          "models": [
+            "FP6",
+            "Fairphone 6"
+          ]
+        },
+        {
           "brand": "Google",
           "model": "Pixel 10",
           "codename": "frankel"
@@ -26713,6 +27469,15 @@
         {
           "brand": "Fairphone",
           "model": "The Fairphone (Gen. 6)",
+          "codename": "FP6",
+          "models": [
+            "FP6",
+            "Fairphone 6"
+          ]
+        },
+        {
+          "brand": "Fairphone",
+          "model": "The Fairphone (Gen. 6+)",
           "codename": "FP6",
           "models": [
             "FP6",
@@ -27575,6 +28340,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -28002,6 +28784,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -28120,6 +28912,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -28915,6 +29715,14 @@
           "brand": "OnePlus",
           "model": "One",
           "codename": "bacon"
+        },
+        {
+          "brand": "Oppo",
+          "model": "Find X",
+          "codename": "findx",
+          "models": [
+            "PAFM00"
+          ]
         },
         {
           "brand": "Razer",
@@ -29766,6 +30574,7 @@
           "codename": "pdx257",
           "forumUrl": "https://xdaforums.com/f/sony-xperia-10-vii.12986/?prefix_id=33",
           "models": [
+            "XQ-FE44",
             "XQ-FE54",
             "XQ-FE72"
           ]
@@ -29775,6 +30584,7 @@
           "model": "Xperia 10 VIII",
           "codename": "pdx268",
           "models": [
+            "XQ-GH44",
             "XQ-GH54",
             "XQ-GH74"
           ]
@@ -30300,6 +31110,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -30324,6 +31145,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -30450,6 +31281,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -30640,6 +31476,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -30775,6 +31621,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -31210,6 +32077,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "ZTE",
@@ -31669,6 +32544,15 @@
         {
           "brand": "Fairphone",
           "model": "The Fairphone (Gen. 6)",
+          "codename": "FP6",
+          "models": [
+            "FP6",
+            "Fairphone 6"
+          ]
+        },
+        {
+          "brand": "Fairphone",
+          "model": "The Fairphone (Gen. 6+)",
           "codename": "FP6",
           "models": [
             "FP6",
@@ -32577,6 +33461,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -33060,6 +33961,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -33190,6 +34101,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -33993,6 +34912,14 @@
           "brand": "OnePlus",
           "model": "One",
           "codename": "bacon"
+        },
+        {
+          "brand": "Oppo",
+          "model": "Find X",
+          "codename": "findx",
+          "models": [
+            "PAFM00"
+          ]
         },
         {
           "brand": "Razer",
@@ -34918,6 +35845,7 @@
           "codename": "pdx257",
           "forumUrl": "https://xdaforums.com/f/sony-xperia-10-vii.12986/?prefix_id=33",
           "models": [
+            "XQ-FE44",
             "XQ-FE54",
             "XQ-FE72"
           ]
@@ -34927,6 +35855,7 @@
           "model": "Xperia 10 VIII",
           "codename": "pdx268",
           "models": [
+            "XQ-GH44",
             "XQ-GH54",
             "XQ-GH74"
           ]
@@ -35466,6 +36395,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -35490,6 +36430,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -35616,6 +36566,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -35806,6 +36761,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -35941,6 +36906,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -36376,6 +37362,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Yandex",
@@ -36932,6 +37926,17 @@
           "codename": "apollon",
           "models": [
             "M2007J3SG"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
           ]
         },
         {
@@ -37595,6 +38600,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -37957,6 +38979,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -38060,6 +39092,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -38976,6 +40016,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -39000,6 +40051,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -39102,6 +40163,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -39292,6 +40358,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3S",
           "codename": "Mi8937",
           "models": [
@@ -39427,6 +40503,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -39812,6 +40909,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Samsung",
@@ -47181,6 +48286,23 @@
         },
         {
           "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "edge s",
           "codename": "nio",
           "forumUrl": "https://xdaforums.com/f/motorola-moto-g100-edge-s.12173/?prefix_id=33",
@@ -47608,6 +48730,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -47711,6 +48843,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -48700,6 +49840,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -48724,6 +49875,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -48831,6 +49992,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -49021,6 +50187,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 4 (India)",
           "codename": "Mi8937",
           "models": [
@@ -49132,6 +50308,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -49575,6 +50772,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         },
         {
           "brand": "Lenovo",
@@ -50284,11 +51489,6 @@
         },
         {
           "brand": "Xiaomi",
-          "model": "Mi 9",
-          "codename": "cepheus"
-        },
-        {
-          "brand": "Xiaomi",
           "model": "Mi A2 Lite",
           "codename": "daisy"
         },
@@ -50376,15 +51576,6 @@
           "brand": "Xiaomi",
           "model": "Redmi 9A",
           "codename": "garden"
-        },
-        {
-          "brand": "Xiaomi",
-          "model": "Redmi K20 Pro",
-          "codename": "raphael",
-          "models": [
-            "Mi 9T Pro",
-            "Redmi K20 Pro Premium Edition"
-          ]
         },
         {
           "brand": "Xiaomi",
@@ -51289,6 +52480,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -51313,6 +52515,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -51444,6 +52656,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -51634,6 +52851,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3",
           "codename": "ido",
           "models": [
@@ -51798,6 +53025,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -52246,6 +53494,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -52472,6 +53728,23 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-2",
+            "XT2601-3"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "edge 70 (India)",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-4"
           ]
         },
         {
@@ -52935,6 +54208,16 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g71s",
+          "codename": "rhodep",
+          "models": [
+            "XT2225-2",
+            "XT2169-2",
+            "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -53038,6 +54321,14 @@
             "XT2301-5",
             "motorola edge 30 pro",
             "motorola edge plus (2022)"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto x70 air",
+          "codename": "roadstr",
+          "models": [
+            "XT2601-1"
           ]
         },
         {
@@ -54452,6 +55743,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -54476,6 +55778,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -54607,6 +55919,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -54797,6 +56114,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 3",
           "codename": "ido",
           "models": [
@@ -54961,6 +56288,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -55409,6 +56757,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -56275,6 +57631,17 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Mi 9",
+          "codename": "cepheus",
+          "models": [
+            "M1902F1G",
+            "M1902F1A",
+            "M1902F1T",
+            "M1902F1C"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Mi 9 Lite",
           "codename": "pyxis",
           "models": [
@@ -56299,6 +57666,16 @@
           "models": [
             "M1903F10G",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Mi 9T Pro",
+          "codename": "raphael",
+          "models": [
+            "M1903F11G",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -56406,6 +57783,11 @@
             "22120RN86I",
             "2212ARNC4L"
           ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "POCO C65",
+          "codename": "gale"
         },
         {
           "brand": "Xiaomi",
@@ -56596,6 +57978,16 @@
         },
         {
           "brand": "Xiaomi",
+          "model": "Redmi 13C",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi 13C NFC",
+          "codename": "gale"
+        },
+        {
+          "brand": "Xiaomi",
           "model": "Redmi 4 (India)",
           "codename": "Mi8937",
           "models": [
@@ -56707,6 +58099,27 @@
           "models": [
             "M1903F10I",
             "Mi 9T"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (China)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11A",
+            "M1903F11C",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
+          ]
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Redmi K20 Pro (India)",
+          "codename": "raphael",
+          "models": [
+            "M1903F11I",
+            "Mi 9T Pro",
+            "Redmi K20 Pro Premium Edition"
           ]
         },
         {
@@ -57150,6 +58563,14 @@
           "brand": "Xiaomi",
           "model": "Redmi Y3",
           "codename": "onclite"
+        },
+        {
+          "brand": "Xiaomi",
+          "model": "Xiaomi 12T",
+          "codename": "plato",
+          "models": [
+            "22071212AG"
+          ]
         }
       ],
       "downloadLabel": "Official downloads",
@@ -57722,10 +59143,6 @@
       "imageAsset": "images/device_vsmart.png"
     },
     {
-      "name": "Walmart",
-      "imageAsset": "images/device_walmart.png"
-    },
-    {
       "name": "Wileyfox",
       "imageAsset": "images/device_wileyfox.png"
     },
@@ -57756,6 +59173,10 @@
     {
       "name": "Zinwa",
       "imageAsset": "images/device_zinwa.png"
+    },
+    {
+      "name": "onn.",
+      "imageAsset": "images/branding.png"
     }
   ]
 }
