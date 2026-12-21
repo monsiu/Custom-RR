@@ -28,7 +28,7 @@ dependencies:
   http: ^1.7.0
   dynamic_color: ^2.1.0
   material_ui: ^1.14.0
-  xml: ^7.2.0
+  xml: ^7.1.0
   qr_flutter: ^4.1.0
   # In-app updater: download the matching split APK from the latest
   # GitHub release and hand it to the system installer.
