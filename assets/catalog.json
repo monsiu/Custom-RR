@@ -1,6 +1,6 @@
 {
   "_generated": "tool/sync_catalog.dart",
-  "_generatedAt": "2026-12-21T16:46:32.283251Z",
+  "_generatedAt": "2026-12-28T17:38:25.381650Z",
   "roms": [
     {
       "id": "lineage",
@@ -1004,6 +1004,23 @@
           ]
         },
         {
+          "brand": "Meizu",
+          "model": "16th",
+          "codename": "m1882",
+          "models": [
+            "M882H",
+            "M882Q"
+          ]
+        },
+        {
+          "brand": "Meizu",
+          "model": "16th Plus",
+          "codename": "m1892",
+          "models": [
+            "M892Q"
+          ]
+        },
+        {
           "brand": "Motorola",
           "model": "defy 2021",
           "codename": "bathena",
@@ -1522,6 +1539,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
@@ -4825,6 +4854,11 @@
           "brand": "Xiaomi",
           "model": "Xiaomi TV Box S (2nd gen)",
           "codename": "jaws"
+        },
+        {
+          "brand": "ZTE",
+          "model": "Axon 7",
+          "codename": "axon7"
         },
         {
           "brand": "ZTE",
@@ -15742,6 +15776,18 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -18676,6 +18722,18 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -21392,6 +21450,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
@@ -28207,6 +28277,23 @@
           ]
         },
         {
+          "brand": "Meizu",
+          "model": "16th",
+          "codename": "m1882",
+          "models": [
+            "M882H",
+            "M882Q"
+          ]
+        },
+        {
+          "brand": "Meizu",
+          "model": "16th Plus",
+          "codename": "m1892",
+          "models": [
+            "M892Q"
+          ]
+        },
+        {
           "brand": "Motorola",
           "model": "defy 2021",
           "codename": "bathena",
@@ -28790,6 +28877,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
@@ -32088,6 +32187,11 @@
         },
         {
           "brand": "ZTE",
+          "model": "Axon 7",
+          "codename": "axon7"
+        },
+        {
+          "brand": "ZTE",
           "model": "Axon 9 Pro",
           "codename": "akershus",
           "models": [
@@ -33328,6 +33432,23 @@
           ]
         },
         {
+          "brand": "Meizu",
+          "model": "16th",
+          "codename": "m1882",
+          "models": [
+            "M882H",
+            "M882Q"
+          ]
+        },
+        {
+          "brand": "Meizu",
+          "model": "16th Plus",
+          "codename": "m1892",
+          "models": [
+            "M892Q"
+          ]
+        },
+        {
           "brand": "Motorola",
           "model": "defy 2021",
           "codename": "bathena",
@@ -33967,6 +34088,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
@@ -37382,6 +37515,11 @@
         },
         {
           "brand": "ZTE",
+          "model": "Axon 7",
+          "codename": "axon7"
+        },
+        {
+          "brand": "ZTE",
           "model": "Axon 9 Pro",
           "codename": "akershus",
           "models": [
@@ -38985,6 +39123,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
@@ -48740,6 +48890,18 @@
         },
         {
           "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
+          ]
+        },
+        {
+          "brand": "Motorola",
           "model": "moto g82 5G",
           "codename": "rhodep",
           "models": [
@@ -54214,6 +54376,18 @@
             "XT2225-2",
             "XT2169-2",
             "moto g71 5G"
+          ]
+        },
+        {
+          "brand": "Motorola",
+          "model": "moto g8",
+          "codename": "rav",
+          "models": [
+            "XT2045-1",
+            "XT2045-2",
+            "XT2045-3",
+            "XT2045-5",
+            "XT2045-6"
           ]
         },
         {
