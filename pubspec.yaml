@@ -28,11 +28,11 @@ dependencies:
   http: ^1.7.0
   dynamic_color: ^2.1.0
   material_ui: ^1.14.0
-  xml: ^7.2.0
+  xml: ^7.4.0
   qr_flutter: ^4.1.0
   # In-app updater: download the matching split APK from the latest
   # GitHub release and hand it to the system installer.
-  dio: ^5.11.0
+  dio: ^5.12.0
   device_info_plus: ^13.3.0
   open_filex: ^5.0.0
   path_provider: ^2.1.7
